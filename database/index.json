@@ -1203,5 +1203,24 @@
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/h3YyESKtOy7Rrv7zymyF9kfpz7T.jpg",
     "banner": "https://image.tmdb.org/t/p/w1280/lL0rMeVqiOyVwmft6oPKQKbDYr6.jpg"
+  },
+  {
+    "id": "bakuman",
+    "title": "Bakuman",
+    "description": "Moritaka Mashiro est un étudiant de neuvième année qui a un talent inné pour le dessin et Akito Takagi, le meilleur élève de sa classe veut devenir mangaka.\nAprès beaucoup d'argumentation, Takagi convainc Mashiro de s'associer pour créer ensemble le meilleur manga que le Japon n'ait jamais eu.\nTakagi avec son don pour l'écriture espère devenir un très grand mangaka et Mashiro avec son talent pour le dessin espère se marier avec la fille de ses rêves, Azuki Miho.",
+    "genres": [
+      "Comédie",
+      "Drame",
+      "Romance",
+      "School Life",
+      "Shônen",
+      "Slice of Life"
+    ],
+    "rating": "7.9",
+    "year": "2010",
+    "status": "termine",
+    "statusLabel": "Terminé",
+    "poster": "https://image.tmdb.org/t/p/w780/fwch4T5aUDPuJ6zUzkub8prfhtI.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/ykRIm63qSZiYqWbZZzBMe9EFGYY.jpg"
   }
 ]

@@ -1,0 +1,381 @@
+{
+  "id": "food-wars",
+  "title": "Food Wars",
+  "poster": "https://image.tmdb.org/t/p/w780/eAQHqcJXP0FBzXvQkIV5g5ZueZb.jpg",
+  "banner": "https://image.tmdb.org/t/p/original/oT4hqaCkjdVHdbyhRmo9KhVq4pV.jpg",
+  "bannerFallback": "https://image.tmdb.org/t/p/w780/eAQHqcJXP0FBzXvQkIV5g5ZueZb.jpg",
+  "description": "Sôma Yukihira, 15 ans, rêve de surpasser son père Jôichirô, cuisinier de talent, et de reprendre le petit restaurant familial. Pour lui, son avenir est tout tracé : dès qu'il terminera sa dernière année de collège, il s'investira à plein temps dans le restaurant. Malheureusement, son père en décide autrement lorsqu'il accepte un travail à New York, dans un grand hôtel. Avant de partir, il oriente Sôma vers un prestigieux lycée, qui forme les meilleurs cuisiniers du Japon. Mais l'établissement est réputé extrêmement difficile et seuls 10% des élèves réussissent à y obtenir un diplôme. Mais Sôma, motivé par son père, a bien l'intention de faire partie des meilleurs.",
+  "genres": [
+    "Comédie",
+    "Ecchi",
+    "Romance",
+    "School Life",
+    "Drame"
+  ],
+  "rating": "7.8",
+  "year": "2015",
+  "status": "termine",
+  "statusLabel": "Terminé",
+  "heroTitle": "Food Wars",
+  "stats": [
+    {
+      "v": "3",
+      "l": "Saisons"
+    },
+    {
+      "v": "7.8",
+      "l": "Note"
+    },
+    {
+      "v": "2015",
+      "l": "Année"
+    },
+    {
+      "v": "24 min",
+      "l": "Durée / ép."
+    }
+  ],
+  "heroMeta": [
+    {
+      "icon": "⭐",
+      "text": "7.8"
+    },
+    {
+      "text": "🎬 3 Saisons · 61 Éps"
+    },
+    {
+      "text": "📅 2015"
+    },
+    {
+      "color": "#94a3b8",
+      "text": "● Terminé"
+    }
+  ],
+  "seasons": {
+    "1": {
+      "label": "Saison 1",
+      "title": "Saison 1",
+      "episodes": [
+        {
+          "n": 1,
+          "title": "Un Désert sans fin",
+          "id": "mqzaxmuhgi2m"
+        },
+        {
+          "n": 2,
+          "title": "Le Palais divin",
+          "id": "pkxoqy9egjrn"
+        },
+        {
+          "n": 3,
+          "title": "Le Chef qui ne sourit pas",
+          "id": "b1a1ynew0f6x"
+        },
+        {
+          "n": 4,
+          "title": "Marie de l’Étoile Polaire",
+          "id": "5o6x037pzpva"
+        },
+        {
+          "n": 5,
+          "title": "Reine de glace et ouragan printanier",
+          "id": "3mttsfy5432o"
+        },
+        {
+          "n": 6,
+          "title": "Le prédateur carnivore",
+          "id": "zl08eak6x495"
+        },
+        {
+          "n": 7,
+          "title": "Donburi paisible et donburi enflammé",
+          "id": "n3ytxf74v5x1"
+        },
+        {
+          "n": 8,
+          "title": "Une symphonie de créativité",
+          "id": "m8wuzwaut7x1"
+        },
+        {
+          "n": 9,
+          "title": "La splendeur cachée des montagnes",
+          "id": "tfkr2fvgf2s5"
+        },
+        {
+          "n": 10,
+          "title": "La recette parfaite",
+          "id": "btfjcii36vfz"
+        },
+        {
+          "n": 11,
+          "title": "Le magicien venu de l'est",
+          "id": "rt51dsvwh2q6"
+        },
+        {
+          "n": 12,
+          "title": "Mémoires d’un plat",
+          "id": "i2nrwwjhvx4q"
+        },
+        {
+          "n": 13,
+          "title": "Les oeufs de l'aube",
+          "id": "5z3x9u0zkggm"
+        },
+        {
+          "n": 14,
+          "title": "Métamorphose",
+          "id": "hq81nczrn83j"
+        },
+        {
+          "n": 15,
+          "title": "L'homme qu'on surnommait le démon",
+          "id": "2knq9nk5l9e9"
+        },
+        {
+          "n": 16,
+          "title": "Le Chef qui a parcouru le monde",
+          "id": "uorx0lgcd4dn"
+        },
+        {
+          "n": 17,
+          "title": "Fantastique karaage",
+          "id": "p46nt7yeic2n"
+        },
+        {
+          "n": 18,
+          "title": "Le karaage de l'adolescence",
+          "id": "26e110d49b0a"
+        },
+        {
+          "n": 19,
+          "title": "Les Élus",
+          "id": "n7s27cbfadsh"
+        },
+        {
+          "n": 20,
+          "title": "L'Ascension du dragon agenouillé",
+          "id": "qmnwhoy83857"
+        },
+        {
+          "n": 21,
+          "title": "L'inconnu connu",
+          "id": "ioysxvk4k10u"
+        },
+        {
+          "n": 22,
+          "title": "Tout sauf banal",
+          "id": "0wxao5lc0cvp"
+        },
+        {
+          "n": 23,
+          "title": "La fleur bourgeonnante",
+          "id": "ri3ejk6c315d"
+        },
+        {
+          "n": 24,
+          "title": "Le Festin des guerriers",
+          "id": "vmqiu0mnoaul"
+        }
+      ]
+    },
+    "2": {
+      "label": "Saison 2",
+      "title": "Saison 2",
+      "episodes": [
+        {
+          "n": 1,
+          "title": "Les fondamentaux du Bento",
+          "id": "wz85wfn88i2b"
+        },
+        {
+          "n": 2,
+          "title": "Côté clair et côté obscur",
+          "id": "q7oearqjf7a3"
+        },
+        {
+          "n": 3,
+          "title": "La génération Diamant",
+          "id": "qd6mfsgk2w3z"
+        },
+        {
+          "n": 4,
+          "title": "Le traqueur",
+          "id": "khgpwskxedzl"
+        },
+        {
+          "n": 5,
+          "title": "Le secret de la première bouchée",
+          "id": "37c826o5u6lo"
+        },
+        {
+          "n": 6,
+          "title": "Demain sera un autre jour",
+          "id": "fo0qk3k6s3zi"
+        },
+        {
+          "n": 7,
+          "title": "Les bêtes s'entre-dévorent",
+          "id": "hg6djkegk3jt"
+        },
+        {
+          "n": 8,
+          "title": "Un combat autour d'une saison",
+          "id": "9zmj2zcbx40m"
+        },
+        {
+          "n": 9,
+          "title": "Le sabre qui annonce l'automne",
+          "id": "gblsugxxtalq"
+        },
+        {
+          "n": 10,
+          "title": "Une nouvelle perle",
+          "id": "hnw9qsjg1rga"
+        },
+        {
+          "n": 11,
+          "title": "Les stagiaires",
+          "id": "xpmgsmz8eabz"
+        },
+        {
+          "n": 12,
+          "title": "Le retour du magicien",
+          "id": "sbpc5txggeqr"
+        },
+        {
+          "n": 13,
+          "title": "Magnificence",
+          "id": "zwa7oh96qzw4"
+        }
+      ]
+    },
+    "3": {
+      "label": "Saison 3",
+      "title": "Saison 3",
+      "episodes": [
+        {
+          "n": 1,
+          "title": "Défier les dix maîtres",
+          "id": "0z4a46rabfpx"
+        },
+        {
+          "n": 2,
+          "title": "Anesthésiant et relevé",
+          "id": "oc13p0riqwgo"
+        },
+        {
+          "n": 3,
+          "title": "Le festival Gekkyo",
+          "id": "qxhcs4uqiyt1"
+        },
+        {
+          "n": 4,
+          "title": "A l'ombre de la grande table",
+          "id": "klwtfrkldpnq"
+        },
+        {
+          "n": 5,
+          "title": "Une table dans les ténèbres",
+          "id": "eueepew01u4i"
+        },
+        {
+          "n": 6,
+          "title": "La Reine emprisonnée",
+          "id": "02b6p486beo3"
+        },
+        {
+          "n": 7,
+          "title": "l'éffondrement de l’académie",
+          "id": "qw48cyc7gux7"
+        },
+        {
+          "n": 8,
+          "title": "L'alchimiste",
+          "id": "fypiqp8aikf8"
+        },
+        {
+          "n": 9,
+          "title": "Chasser les survivants",
+          "id": "3eqvg3r1yy21"
+        },
+        {
+          "n": 10,
+          "title": "Un saumon frétillant",
+          "id": "3u9dski9clde"
+        },
+        {
+          "n": 11,
+          "title": "Le chevalier blanc de la gastronomie",
+          "id": "zkqlpi7pnws7"
+        },
+        {
+          "n": 12,
+          "title": "Celui qui vise les sommets",
+          "id": "ebevec1s5zsw"
+        },
+        {
+          "n": 13,
+          "title": "Les examens de passage",
+          "id": "z81j4f1uem1a"
+        },
+        {
+          "n": 14,
+          "title": "Train Tootsuki au départ",
+          "id": "xflzufcdodr6"
+        },
+        {
+          "n": 15,
+          "title": "Jeanne d'Arc se dresse",
+          "id": "9ylsb75e0fxv"
+        },
+        {
+          "n": 16,
+          "title": "La revanche",
+          "id": "prkiukm57uqm"
+        },
+        {
+          "n": 17,
+          "title": "Sur la corde raide",
+          "id": "gaunbdxuij1n"
+        },
+        {
+          "n": 18,
+          "title": "Cuisiner pour autrui",
+          "id": "6upkatl1dtxe"
+        },
+        {
+          "n": 19,
+          "title": "Déclaration de guerre",
+          "id": "lnzbj7ca42y6"
+        },
+        {
+          "n": 20,
+          "title": "L'apprentissage d'Erina",
+          "id": "w2xbrty51bt1"
+        },
+        {
+          "n": 21,
+          "title": "L'Explorateur",
+          "id": "c21w7b7v8xyp"
+        },
+        {
+          "n": 22,
+          "title": "Vers la bataille décisive",
+          "id": "0si1codw57uo"
+        },
+        {
+          "n": 23,
+          "title": "Pour l'Étoile Polaire",
+          "id": "4xf8ji0z2q8s"
+        },
+        {
+          "n": 24,
+          "title": "Ce qui pousse les plus forts",
+          "id": "s821xt8es7qm"
+        }
+      ]
+    }
+  },
+  "sourceUrl": "https://anime-sama.to/catalogue/food-wars/",
+  "tmdbId": 62273
+}

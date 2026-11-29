@@ -295,7 +295,7 @@
   {
     "id": "tokyo-ghoul",
     "title": "Tokyo Ghoul",
-    "poster": "https://i.imgur.com/aSXeppv.jpeg",
+    "poster": "https://image.tmdb.org/t/p/w780/4pBlCrKTZmL0kMKry6IK90gDkZ5.jpg",
     "rating": "7.6",
     "year": "2014",
     "status": "termine",
@@ -304,15 +304,16 @@
       "Action",
       "Drame",
       "Horreur",
-      "Épouvante",
       "Mystère",
       "Psychologique",
       "Seinen",
       "Surnaturel",
       "Science",
-      "Fiction",
+      "fiction",
       "Fantastique"
-    ]
+    ],
+    "description": "Tokyo est devenue une ville cruelle et impitoyable, un endroit où des créatures vicieuses appelées «goules» existent aux côtés des humains. Les habitants de cette grande métropole vivent dans la peur constante de ces sauvages sanguinaires et de leur soif de chair humaine. Cependant, la plus grande menace que ces goules posent est leur capacité dangereuse à se faire passer pour des humains et de se fondre dans la société.\nL'histoire suit Ken Kaneki, un étudiant universitaire timide qui est immédiatement attiré par Rize Kamishiro, une lectrice avide comme lui.\nCependant, Rize n'est pas exactement ce qu'elle pretend être. Durant un rendez-vous, elle manque de tuer Kaneki en lui dévoilant sa nature de goule.\nIl survit grâce aux organes de Rize, greffés à la place de ceux qu'elle avait détruit en l'attaquant. Le jeune homme est désormais un hybride, mi-humain, mi-goule et va vivre un véritable enfer.",
+    "banner": "https://image.tmdb.org/t/p/w1280/jnwRlthXIgJB75Mt9GEl93Dczki.jpg"
   },
   {
     "id": "fairy-tail",

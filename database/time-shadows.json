@@ -1,0 +1,193 @@
+{
+  "id": "time-shadows",
+  "title": "Time Shadows",
+  "poster": "https://image.tmdb.org/t/p/w780/m9e7chRW8Q8Go1Dv00RCUHbMoNe.jpg",
+  "banner": "https://image.tmdb.org/t/p/original/1czz0r7urqCPP0CZTAEkCk4TZY1.jpg",
+  "bannerFallback": "https://image.tmdb.org/t/p/w780/m9e7chRW8Q8Go1Dv00RCUHbMoNe.jpg",
+  "description": "Lorsqu'il apprend que Ushio, son amie d'enfance, est décédée, Shimpei décide de retourner sur son île natale, Hitogashima. Là-bas, il se rend vite compte que quelque chose ne tourne pas rond... S'il s'agissait d'une mort accidentelle, pourquoi une autopsie a-t-elle été réalisée ? Qu'a bien pu voir Mio, la petite sœur d'Ushio ? Mais avant de pouvoir répondre à ses questions, Shimpei et Mio sont assassinés par un double de cette dernière... Et voilà que Shimpei se réveille à nouveau sur le bateau qui le conduit à Hitogashima pour assister à l'enterrement d'Ushio...",
+  "genres": [
+    "Drame",
+    "Mystère",
+    "Romance",
+    "Surnaturel",
+    "Crime",
+    "Famille",
+    "Voyage temporel",
+    "Action",
+    "Thriller"
+  ],
+  "rating": "?",
+  "year": "????",
+  "status": "cours",
+  "statusLabel": "En cours",
+  "heroTitle": "Time Shadows",
+  "stats": [
+    {
+      "v": "1",
+      "l": "Saisons"
+    },
+    {
+      "v": "?",
+      "l": "Note"
+    },
+    {
+      "v": "????",
+      "l": "Année"
+    },
+    {
+      "v": "24 min",
+      "l": "Durée / ép."
+    }
+  ],
+  "heroMeta": [
+    {
+      "icon": "⭐",
+      "text": "?"
+    },
+    {
+      "text": "🎬 1 Saisons · 25 Éps"
+    },
+    {
+      "text": "📅 ????"
+    },
+    {
+      "color": "#4ade80",
+      "text": "● En cours"
+    }
+  ],
+  "seasons": {
+    "1": {
+      "label": "Saison 1",
+      "title": "Saison 1",
+      "episodes": [
+        {
+          "n": 1,
+          "title": "Adieu, jours d'été",
+          "id": "c7pz5hwjjin7"
+        },
+        {
+          "n": 2,
+          "title": "Les ombres",
+          "id": "niylokno9ev1"
+        },
+        {
+          "n": 3,
+          "title": "A la dérive",
+          "id": "57ircwysztmp"
+        },
+        {
+          "n": 4,
+          "title": "Jamais vu",
+          "id": "zxf0faarchq0"
+        },
+        {
+          "n": 5,
+          "title": "Maelstrom",
+          "id": "r077gz9paytm"
+        },
+        {
+          "n": 6,
+          "title": "Une résonance orbitale",
+          "id": "b0kma8bz2u41"
+        },
+        {
+          "n": 7,
+          "title": "Ennemis",
+          "id": "v2xexqg01ql0"
+        },
+        {
+          "n": 8,
+          "title": "Mémento",
+          "id": "qnbk6grwlu94"
+        },
+        {
+          "n": 9,
+          "title": "Faisons couler les larmes",
+          "id": "ruzzbmglimub"
+        },
+        {
+          "n": 10,
+          "title": "Au cœur des ténèbres",
+          "id": "m2ie4pahk656"
+        },
+        {
+          "n": 11,
+          "title": "L'heure de se nourrir",
+          "id": "12hw1mzm27tn"
+        },
+        {
+          "n": 12,
+          "title": "Une nuit ensanglantée",
+          "id": "y6hsn5lsjv26"
+        },
+        {
+          "n": 13,
+          "title": "Ami",
+          "id": "pm6vm2lgsplc"
+        },
+        {
+          "n": 14,
+          "title": "Être ou ne pas être",
+          "id": "hnyja8ok2nm8"
+        },
+        {
+          "n": 15,
+          "title": "Lumière, caméra et action",
+          "id": "snb3wjhqgy92"
+        },
+        {
+          "n": 16,
+          "title": "L'originel",
+          "id": "icx2wpvwqzka"
+        },
+        {
+          "n": 17,
+          "title": "Décision",
+          "id": "d6rj0xtantp5"
+        },
+        {
+          "n": 18,
+          "title": "Confrontation",
+          "id": "v56n0w4zm2yg"
+        },
+        {
+          "n": 19,
+          "title": "Fabriqué en noir",
+          "id": "7l7u92nm6b1u"
+        },
+        {
+          "n": 20,
+          "title": "Tout (n')est (pas) perdu",
+          "id": "ivmcex6e1eh2"
+        },
+        {
+          "n": 21,
+          "title": "La journée la plus longue de Shinpei Ajiro",
+          "id": "cwqbgd9rvzdh"
+        },
+        {
+          "n": 22,
+          "title": "Retour au bercail",
+          "id": "98t1tmuz20sa"
+        },
+        {
+          "n": 23,
+          "title": "Une nuit éternelle",
+          "id": "d7s86jzg2dq2"
+        },
+        {
+          "n": 24,
+          "title": "Nouveau rendu de l'été",
+          "id": "jfhkcqgw9qof"
+        },
+        {
+          "n": 25,
+          "title": "Je suis de retour",
+          "id": "67u5vdab3shd"
+        }
+      ]
+    }
+  },
+  "sourceUrl": "https://anime-sama.to/catalogue/time-shadows/",
+  "tmdbId": 117933
+}

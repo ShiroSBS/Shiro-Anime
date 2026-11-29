@@ -1,0 +1,123 @@
+{
+  "id": "blue-period",
+  "title": "Blue Period",
+  "poster": "https://image.tmdb.org/t/p/w780/cyCMX96AoqT9igMbE0a6njreAEd.jpg",
+  "banner": "https://image.tmdb.org/t/p/original/kAGKVtmsnkoTKdmp0iVCyHMrOZ9.jpg",
+  "bannerFallback": "https://image.tmdb.org/t/p/w780/cyCMX96AoqT9igMbE0a6njreAEd.jpg",
+  "description": "L'histoire nous entraîne dans le quotidien de Yatora Yaguchi, un lycéen avec de bonnes notes mais sans réelles ambitions. Un jour, alors qu'il entre dans la salle d'art, une peinture isolée attire son regard, le faisant découvrir une beauté qu'il n'avait jamais connue.\n\nGrâce à cette peinture, Yatora a enfin trouvé sa voie. Dans l'optique de pouvoir intégrer une université d'art, ce jeune lycéen va plonger dans ce monde sans expériences préalable.",
+  "genres": [
+    "Drame",
+    "School Life",
+    "Seinen",
+    "Slice of Life"
+  ],
+  "rating": "7.7",
+  "year": "2021",
+  "status": "termine",
+  "statusLabel": "Terminé",
+  "heroTitle": "Blue Period",
+  "stats": [
+    {
+      "v": "1",
+      "l": "Saisons"
+    },
+    {
+      "v": "7.7",
+      "l": "Note"
+    },
+    {
+      "v": "2021",
+      "l": "Année"
+    },
+    {
+      "v": "24 min",
+      "l": "Durée / ép."
+    }
+  ],
+  "heroMeta": [
+    {
+      "icon": "⭐",
+      "text": "7.7"
+    },
+    {
+      "text": "🎬 1 Saisons · 12 Éps"
+    },
+    {
+      "text": "📅 2021"
+    },
+    {
+      "color": "#94a3b8",
+      "text": "● Terminé"
+    }
+  ],
+  "seasons": {
+    "1": {
+      "label": "Saison 1",
+      "title": "Saison 1",
+      "episodes": [
+        {
+          "n": 1,
+          "title": "J'ai succombé au plaisir de peindre",
+          "id": "ut01d009pg0a"
+        },
+        {
+          "n": 2,
+          "title": "Il n'a pas bronzé du tout",
+          "id": "p8nim25i6ki0"
+        },
+        {
+          "n": 3,
+          "title": "La Prépa de la mort",
+          "id": "cc31qzfknr49"
+        },
+        {
+          "n": 4,
+          "title": "Vers où on va ?",
+          "id": "dfgydjbjw53d"
+        },
+        {
+          "n": 5,
+          "title": "Je comprends le sujet, mais je n'y arrive pas",
+          "id": "nrb9rdhtfhry"
+        },
+        {
+          "n": 6,
+          "title": "Grosses dépressions nerveuses",
+          "id": "hk07vnpd98zk"
+        },
+        {
+          "n": 7,
+          "title": "Le début du premier examen",
+          "id": "xl6xb3r6g54z"
+        },
+        {
+          "n": 8,
+          "title": "Remue-méninges",
+          "id": "t4iouezu35bk"
+        },
+        {
+          "n": 9,
+          "title": "Lame errante",
+          "id": "olt7zktb2pxt"
+        },
+        {
+          "n": 10,
+          "title": "Notre couleur bleue",
+          "id": "hk6kp5qnrwsk"
+        },
+        {
+          "n": 11,
+          "title": "Le début du deuxième examen",
+          "id": "a7p0utaubjjc"
+        },
+        {
+          "n": 12,
+          "title": "Le début des teintes",
+          "id": "qm51ikg5nl34"
+        }
+      ]
+    }
+  },
+  "sourceUrl": "https://anime-sama.to/catalogue/blue-period/",
+  "tmdbId": 116983
+}

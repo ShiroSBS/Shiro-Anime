@@ -1,0 +1,326 @@
+{
+  "id": "beastars",
+  "title": "Beastars",
+  "poster": "https://image.tmdb.org/t/p/w780/zKEFedE4KEUWdfPvjVC9G1VyEoK.jpg",
+  "banner": "https://image.tmdb.org/t/p/original/xNFWz7kiuXdoOiN7P2zMNuvsyPA.jpg",
+  "bannerFallback": "https://image.tmdb.org/t/p/w780/zKEFedE4KEUWdfPvjVC9G1VyEoK.jpg",
+  "description": "Au sein de la pension Cherryton cohabitent en harmonie herbivores et carnivores. La consommation de viande est prohibée et les dortoirs sont séparés par régime alimentaire afin d'éviter toute tentation. Tout semble aller pour le mieux... mais chassez le naturel, il revient au galop ! Le corps sans vie de l'alpaga Tem est en effet retrouvé déchiqueté un soir ce qui ravive la méfiance chez les herbivores !",
+  "genres": [
+    "Action",
+    "Comédie",
+    "Drame",
+    "Mature",
+    "Psychologique",
+    "Romance",
+    "Mystère",
+    "Crime",
+    "Slice of Life"
+  ],
+  "rating": "7.6",
+  "year": "2019",
+  "status": "termine",
+  "statusLabel": "Terminé",
+  "heroTitle": "Beastars",
+  "stats": [
+    {
+      "v": "4",
+      "l": "Saisons"
+    },
+    {
+      "v": "7.6",
+      "l": "Note"
+    },
+    {
+      "v": "2019",
+      "l": "Année"
+    },
+    {
+      "v": "24 min",
+      "l": "Durée / ép."
+    }
+  ],
+  "heroMeta": [
+    {
+      "icon": "⭐",
+      "text": "7.6"
+    },
+    {
+      "text": "🎬 4 Saisons · 48 Éps"
+    },
+    {
+      "text": "📅 2019"
+    },
+    {
+      "color": "#94a3b8",
+      "text": "● Terminé"
+    }
+  ],
+  "seasons": {
+    "1": {
+      "label": "Saison 1",
+      "title": "Saison 1",
+      "episodes": [
+        {
+          "n": 1,
+          "title": "La lune et la bête",
+          "id": "n78i2zydb2x0"
+        },
+        {
+          "n": 2,
+          "title": "Les as de l'Académie",
+          "id": "7bnbd24loeyn"
+        },
+        {
+          "n": 3,
+          "title": "La naissance d'un loup",
+          "id": "tyxabay99wsr"
+        },
+        {
+          "n": 4,
+          "title": "Tout donner",
+          "id": "bdm20pdwgfss"
+        },
+        {
+          "n": 5,
+          "title": "Deux versions pour une histoire",
+          "id": "ubf5muvtvezx"
+        },
+        {
+          "n": 6,
+          "title": "Vision trouble : rêve ou réalité ?",
+          "id": "8knqrkm0epf6"
+        },
+        {
+          "n": 7,
+          "title": "Sous le manteau de fourrure",
+          "id": "iybrges933b5"
+        },
+        {
+          "n": 8,
+          "title": "Comme un fil entre les crocs",
+          "id": "ff4ylrldk6nf"
+        },
+        {
+          "n": 9,
+          "title": "Dans la fosse aux lions",
+          "id": "j68ys7gm2uta"
+        },
+        {
+          "n": 10,
+          "title": "Un loup en habit de mouton",
+          "id": "oj94w4kig8mx"
+        },
+        {
+          "n": 11,
+          "title": "Dans le quartier chaud",
+          "id": "5s8ni83k3873"
+        },
+        {
+          "n": 12,
+          "title": "Après la tempête",
+          "id": "jw1n5o0n2wub"
+        }
+      ]
+    },
+    "2": {
+      "label": "Saison 2",
+      "title": "Saison 2",
+      "episodes": [
+        {
+          "n": 1,
+          "title": "Un bruit incessant",
+          "id": "9y9h2otspy6v"
+        },
+        {
+          "n": 2,
+          "title": "La fuite du chien policier",
+          "id": "hh3ajbsph7my"
+        },
+        {
+          "n": 3,
+          "title": "Changements",
+          "id": "5sj8upxb35wd"
+        },
+        {
+          "n": 4,
+          "title": "Imbroglio",
+          "id": "zrosmn5kksqx"
+        },
+        {
+          "n": 5,
+          "title": "Appeler les choses par leur nom",
+          "id": "hi3qkq2d58kl"
+        },
+        {
+          "n": 6,
+          "title": "Fuis, être corrompu",
+          "id": "xr7fkbx9zs7r"
+        },
+        {
+          "n": 7,
+          "title": "Douceur inoubliable",
+          "id": "fhk2uy48w8t6"
+        },
+        {
+          "n": 8,
+          "title": "Rire de nos ombres",
+          "id": "uiosyi8a6aks"
+        },
+        {
+          "n": 9,
+          "title": "En bout de course",
+          "id": "u5t1r2iq8587"
+        },
+        {
+          "n": 10,
+          "title": "Le suspense du chef",
+          "id": "0p5apvxdql8x"
+        },
+        {
+          "n": 11,
+          "title": "Éparpillez vos écailles",
+          "id": "lqzxsxi211bf"
+        },
+        {
+          "n": 12,
+          "title": "Le goût de la rébellion",
+          "id": "mfu7mgu63d42"
+        }
+      ]
+    },
+    "3": {
+      "label": "Saison 3",
+      "title": "Saison 3 Partie 1",
+      "episodes": [
+        {
+          "n": 1,
+          "title": "Un collier qui démange",
+          "id": "rwvgmyrav8mf"
+        },
+        {
+          "n": 2,
+          "title": "Gros nuages à l'horizon",
+          "id": "7m6kppn76fqa"
+        },
+        {
+          "n": 3,
+          "title": "La colère d'un vieux dragon",
+          "id": "usfb4zz8eyfm"
+        },
+        {
+          "n": 4,
+          "title": "L'insoutenable gravité du terrestre",
+          "id": "vmoysn7796dt"
+        },
+        {
+          "n": 5,
+          "title": "Dans la chaîne alimentaire",
+          "id": "n9wx10larhiu"
+        },
+        {
+          "n": 6,
+          "title": "Né au printemps",
+          "id": "bbzfx0rm3dln"
+        },
+        {
+          "n": 7,
+          "title": "L'amour par-dessus tout",
+          "id": "e6mu5iozclp2"
+        },
+        {
+          "n": 8,
+          "title": "La vraie nature de Melon",
+          "id": "lkz5lqbmvtck"
+        },
+        {
+          "n": 9,
+          "title": "Éclosion d'un œuf pourri",
+          "id": "6brc8jvbspyx"
+        },
+        {
+          "n": 10,
+          "title": "Bambi est sain et sauf",
+          "id": "8pjrdesoexd4"
+        },
+        {
+          "n": 11,
+          "title": "Un mystère à éplucher",
+          "id": "llhvd636yn90"
+        },
+        {
+          "n": 12,
+          "title": "Espoirs par-dessus bord",
+          "id": "wueooxc16cb3"
+        }
+      ]
+    },
+    "4": {
+      "label": "Saison 4",
+      "title": "Saison 3 Partie 2",
+      "episodes": [
+        {
+          "n": 1,
+          "title": "Épisode 1",
+          "id": "urdfq2ztb0wx"
+        },
+        {
+          "n": 2,
+          "title": "Épisode 2",
+          "id": "tij8lw97hyqq"
+        },
+        {
+          "n": 3,
+          "title": "Épisode 3",
+          "id": "27pn926et020"
+        },
+        {
+          "n": 4,
+          "title": "Épisode 4",
+          "id": "jo4vzx7iyzov"
+        },
+        {
+          "n": 5,
+          "title": "Épisode 5",
+          "id": "wr52w2sr3iag"
+        },
+        {
+          "n": 6,
+          "title": "Épisode 6",
+          "id": "krrdyzxqu46n"
+        },
+        {
+          "n": 7,
+          "title": "Épisode 7",
+          "id": "xzcij0epf8y8"
+        },
+        {
+          "n": 8,
+          "title": "Épisode 8",
+          "id": "xrhfukqw3lif"
+        },
+        {
+          "n": 9,
+          "title": "Épisode 9",
+          "id": "gl03367cedjc"
+        },
+        {
+          "n": 10,
+          "title": "Épisode 10",
+          "id": "qf5fz0imyufx"
+        },
+        {
+          "n": 11,
+          "title": "Épisode 11",
+          "id": "jx15kjg2nvga"
+        },
+        {
+          "n": 12,
+          "title": "Épisode 12",
+          "id": "32lu2egd8phw"
+        }
+      ]
+    }
+  },
+  "sourceUrl": "https://anime-sama.to/catalogue/beastars/",
+  "tmdbId": 90937
+}

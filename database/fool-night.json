@@ -1,0 +1,139 @@
+{
+  "id": "fool-night",
+  "title": "Fool Night",
+  "poster": "https://image.tmdb.org/t/p/w780/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
+  "banner": "https://image.tmdb.org/t/p/original/96RmpRz1m7YKJoopZNXRGuAEqyE.jpg",
+  "bannerFallback": "https://image.tmdb.org/t/p/w780/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
+  "description": "Dans un lointain futur, l'humanité est à l'agonie ; d'épais nuages masquent le soleil depuis des décennies, provoquant la disparition de nombreuses plantes et, avec elles, une production réduite de dioxygène.\nL'air devenant irrespirable, une technologie a été mise au point pour tenter de pallier au problème : la transfloraison, qui transforme les humains en plantes.\n\nTôshirô Kamiya est un jeune homme vivant dans une grande précarité. Son maigre salaire suffit tout juste à payer les médicaments de sa mère, malade. Quand une importante prime est promise aux volontaires de la transfloraison, il entrevoit enfin une issue. Mais cet acte désespéré pourrait être, en réalité, un nouveau point de départ.",
+  "genres": [
+    "Seinen",
+    "Comédie",
+    "Drame",
+    "Psychologique",
+    "Science",
+    "fiction",
+    "Thriller",
+    "Tragique",
+    "Apocalypse",
+    "Dystopie",
+    "Enquête",
+    "Environnement",
+    "Mort",
+    "Nature",
+    "Société",
+    "Suicide",
+    "Super pouvoirs",
+    "Survie",
+    "Technologies",
+    "Univers alternatif"
+  ],
+  "rating": "7.7",
+  "year": "2026",
+  "status": "termine",
+  "statusLabel": "Terminé",
+  "heroTitle": "Fool Night",
+  "stats": [
+    {
+      "v": "1",
+      "l": "Saisons"
+    },
+    {
+      "v": "7.7",
+      "l": "Note"
+    },
+    {
+      "v": "2026",
+      "l": "Année"
+    },
+    {
+      "v": "24 min",
+      "l": "Durée / ép."
+    }
+  ],
+  "heroMeta": [
+    {
+      "icon": "⭐",
+      "text": "7.7"
+    },
+    {
+      "text": "🎬 1 Saisons · 12 Éps"
+    },
+    {
+      "text": "📅 2026"
+    },
+    {
+      "color": "#94a3b8",
+      "text": "● Terminé"
+    }
+  ],
+  "seasons": {
+    "1": {
+      "label": "Saison 1",
+      "title": "Saison 1",
+      "episodes": [
+        {
+          "n": 1,
+          "title": "Lycoris rouge",
+          "id": "tuz59iegfxrg"
+        },
+        {
+          "n": 2,
+          "title": "Baie de saphir",
+          "id": "qyfch4mbq4fj"
+        },
+        {
+          "n": 3,
+          "title": "Liriopé",
+          "id": "w5f8w3f3vn1r"
+        },
+        {
+          "n": 4,
+          "title": "Lotus",
+          "id": "jnqndd3cmrz4"
+        },
+        {
+          "n": 5,
+          "title": "Gouteng",
+          "id": "yljjfb6ywqm1"
+        },
+        {
+          "n": 6,
+          "title": "Anémone",
+          "id": "84ofxaths85u"
+        },
+        {
+          "n": 7,
+          "title": "Myosotis",
+          "id": "lh60m7nbm2px"
+        },
+        {
+          "n": 8,
+          "title": "Tanaisie",
+          "id": "syn5dwxgs6ds"
+        },
+        {
+          "n": 9,
+          "title": "Poivre de Chine",
+          "id": "x9pc56y5st5m"
+        },
+        {
+          "n": 10,
+          "title": "Gentiane",
+          "id": "jj3l29dsnfrj"
+        },
+        {
+          "n": 11,
+          "title": "Lierre",
+          "id": "0xrymv32xtfo"
+        },
+        {
+          "n": 12,
+          "title": "Passiflore",
+          "id": "710twkwujqxg"
+        }
+      ]
+    }
+  },
+  "sourceUrl": "https://anime-sama.to/catalogue/fool-night/",
+  "tmdbId": 326247
+}

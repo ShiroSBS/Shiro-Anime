@@ -1222,5 +1222,27 @@
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/fwch4T5aUDPuJ6zUzkub8prfhtI.jpg",
     "banner": "https://image.tmdb.org/t/p/w1280/ykRIm63qSZiYqWbZZzBMe9EFGYY.jpg"
+  },
+  {
+    "id": "beastars",
+    "title": "Beastars",
+    "description": "Au sein de la pension Cherryton cohabitent en harmonie herbivores et carnivores. La consommation de viande est prohibée et les dortoirs sont séparés par régime alimentaire afin d'éviter toute tentation. Tout semble aller pour le mieux... mais chassez le naturel, il revient au galop ! Le corps sans vie de l'alpaga Tem est en effet retrouvé déchiqueté un soir ce qui ravive la méfiance chez les herbivores !",
+    "genres": [
+      "Action",
+      "Comédie",
+      "Drame",
+      "Mature",
+      "Psychologique",
+      "Romance",
+      "Mystère",
+      "Crime",
+      "Slice of Life"
+    ],
+    "rating": "7.6",
+    "year": "2019",
+    "status": "termine",
+    "statusLabel": "Terminé",
+    "poster": "https://image.tmdb.org/t/p/w780/zKEFedE4KEUWdfPvjVC9G1VyEoK.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/oU6akWOEEvdoaaK9Sdpzowmi2gR.jpg"
   }
 ]

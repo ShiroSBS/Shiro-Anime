@@ -1,0 +1,127 @@
+{
+  "id": "another",
+  "title": "Another",
+  "poster": "https://image.tmdb.org/t/p/w780/h3YyESKtOy7Rrv7zymyF9kfpz7T.jpg",
+  "banner": "https://image.tmdb.org/t/p/original/lL0rMeVqiOyVwmft6oPKQKbDYr6.jpg",
+  "bannerFallback": "https://image.tmdb.org/t/p/w780/h3YyESKtOy7Rrv7zymyF9kfpz7T.jpg",
+  "description": "En 1972, dans l'établissement de Yomiyama au Japon, un jeune nommé Misaki Yomiyama meurt dans un accident mystérieux. Ses camarades de la classe 3-3, très attristés et ne voulant pas y croire, décident de faire comme si il était encore en vie jusqu'à la fin de l'année, lors de la remise des diplômes. C'est alors le début d'une longue histoire...",
+  "genres": [
+    "Horreur",
+    "Mystère",
+    "Psychologique",
+    "School Life",
+    "Seinen",
+    "Surnaturel",
+    "Drame",
+    "Thriller"
+  ],
+  "rating": "7.1",
+  "year": "2012",
+  "status": "termine",
+  "statusLabel": "Terminé",
+  "heroTitle": "Another",
+  "stats": [
+    {
+      "v": "1",
+      "l": "Saisons"
+    },
+    {
+      "v": "7.1",
+      "l": "Note"
+    },
+    {
+      "v": "2012",
+      "l": "Année"
+    },
+    {
+      "v": "24 min",
+      "l": "Durée / ép."
+    }
+  ],
+  "heroMeta": [
+    {
+      "icon": "⭐",
+      "text": "7.1"
+    },
+    {
+      "text": "🎬 1 Saisons · 12 Éps"
+    },
+    {
+      "text": "📅 2012"
+    },
+    {
+      "color": "#94a3b8",
+      "text": "● Terminé"
+    }
+  ],
+  "seasons": {
+    "1": {
+      "label": "Saison 1",
+      "title": "Saison 1",
+      "episodes": [
+        {
+          "n": 1,
+          "title": "Esquisse",
+          "id": "79v4rkss2o8o"
+        },
+        {
+          "n": 2,
+          "title": "Intention",
+          "id": "rufhowsv3so0"
+        },
+        {
+          "n": 3,
+          "title": "Ossements",
+          "id": "t4ag4n5cinv8"
+        },
+        {
+          "n": 4,
+          "title": "Contour",
+          "id": "dwk77nv3he1b"
+        },
+        {
+          "n": 5,
+          "title": "Diffusion",
+          "id": "4e0ontpdcf34"
+        },
+        {
+          "n": 6,
+          "title": "Tous les deux",
+          "id": "zgv4pmbqm279"
+        },
+        {
+          "n": 7,
+          "title": "Altération",
+          "id": "0cxa69pf5k0g"
+        },
+        {
+          "n": 8,
+          "title": "Glauque",
+          "id": "l20kdd4my6zx"
+        },
+        {
+          "n": 9,
+          "title": "Enchaînement",
+          "id": "pnc6i4s5dgi5"
+        },
+        {
+          "n": 10,
+          "title": "Noir de jais",
+          "id": "c8x27px2ambc"
+        },
+        {
+          "n": 11,
+          "title": "Accident tragique",
+          "id": "59vbplep16we"
+        },
+        {
+          "n": 12,
+          "title": "Le mort",
+          "id": "1f6h7ojdyue8"
+        }
+      ]
+    }
+  },
+  "sourceUrl": "https://anime-sama.to/catalogue/another/",
+  "tmdbId": 42589
+}

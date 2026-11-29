@@ -1149,5 +1149,38 @@
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/qAHpIPbbnrso2ngfjHpVoKdwUQI.jpg",
     "banner": "https://image.tmdb.org/t/p/w1280/yOkNYWCOWLh3HFtUlo3QT1g5pHG.jpg"
+  },
+  {
+    "id": "fool-night",
+    "title": "Fool Night",
+    "description": "Dans un lointain futur, l'humanité est à l'agonie ; d'épais nuages masquent le soleil depuis des décennies, provoquant la disparition de nombreuses plantes et, avec elles, une production réduite de dioxygène.\nL'air devenant irrespirable, une technologie a été mise au point pour tenter de pallier au problème : la transfloraison, qui transforme les humains en plantes.\n\nTôshirô Kamiya est un jeune homme vivant dans une grande précarité. Son maigre salaire suffit tout juste à payer les médicaments de sa mère, malade. Quand une importante prime est promise aux volontaires de la transfloraison, il entrevoit enfin une issue. Mais cet acte désespéré pourrait être, en réalité, un nouveau point de départ.",
+    "genres": [
+      "Seinen",
+      "Comédie",
+      "Drame",
+      "Psychologique",
+      "Science",
+      "fiction",
+      "Thriller",
+      "Tragique",
+      "Apocalypse",
+      "Dystopie",
+      "Enquête",
+      "Environnement",
+      "Mort",
+      "Nature",
+      "Société",
+      "Suicide",
+      "Super pouvoirs",
+      "Survie",
+      "Technologies",
+      "Univers alternatif"
+    ],
+    "rating": "7.7",
+    "year": "2026",
+    "status": "termine",
+    "statusLabel": "Terminé",
+    "poster": "https://image.tmdb.org/t/p/w780/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
   }
 ]

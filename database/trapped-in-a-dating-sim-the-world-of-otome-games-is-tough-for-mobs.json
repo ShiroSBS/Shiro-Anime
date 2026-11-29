@@ -1,0 +1,201 @@
+{
+  "id": "trapped-in-a-dating-sim-the-world-of-otome-games-is-tough-for-mobs",
+  "title": "Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs",
+  "poster": "https://image.tmdb.org/t/p/w780/r8BjELAxhiddM0xc3tdj3ID8VMO.jpg",
+  "banner": "https://image.tmdb.org/t/p/original/dO3VWiuA7st9SolYH6U47j9kKzU.jpg",
+  "bannerFallback": "https://image.tmdb.org/t/p/w780/r8BjELAxhiddM0xc3tdj3ID8VMO.jpg",
+  "description": "Leon, un ancien ouvrier japonais, a été réincarné dans le monde d'un 'otome game'. Dans ce monde, les femmes dominent les hommes et ces derniers ne sont considérés que comme du 'bétail'. Les seules exceptions concernent un groupe de beaux jeunes hommes dirigés par le prince. Malgré tout, Leon possède une arme : ses connaissances de son ancienne vie où sa sœur l'avait forcé à terminer un jeu se déroulant dans ce nouveau monde. Leon, voulant tout simplement vivre à la campagne, va utiliser ce savoir pour déclencher une violente révolte contre les femmes et les hommes séduisants.",
+  "genres": [
+    "Action",
+    "Aventure",
+    "Comédie",
+    "Drame",
+    "Ecchi",
+    "Fantasy",
+    "Romance",
+    "School Life",
+    "Science",
+    "fiction",
+    "Isekai",
+    "Autre monde",
+    "Harem",
+    "Réincarnation / Transmigration",
+    "Fantastique",
+    "Mechas"
+  ],
+  "rating": "7.1",
+  "year": "2022",
+  "status": "termine",
+  "statusLabel": "Terminé",
+  "heroTitle": "Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs",
+  "stats": [
+    {
+      "v": "2",
+      "l": "Saisons"
+    },
+    {
+      "v": "7.1",
+      "l": "Note"
+    },
+    {
+      "v": "2022",
+      "l": "Année"
+    },
+    {
+      "v": "24 min",
+      "l": "Durée / ép."
+    }
+  ],
+  "heroMeta": [
+    {
+      "icon": "⭐",
+      "text": "7.1"
+    },
+    {
+      "text": "🎬 2 Saisons · 24 Éps"
+    },
+    {
+      "text": "📅 2022"
+    },
+    {
+      "color": "#94a3b8",
+      "text": "● Terminé"
+    }
+  ],
+  "seasons": {
+    "1": {
+      "label": "Saison 1",
+      "title": "Saison 1",
+      "episodes": [
+        {
+          "n": 1,
+          "title": "Je déteste cet univers",
+          "id": "en18enpnalhs"
+        },
+        {
+          "n": 2,
+          "title": "Un thé, jeune fille ?",
+          "id": "i6gvo66cd4su"
+        },
+        {
+          "n": 3,
+          "title": "Battons-nous en duel, Votre Altesse",
+          "id": "p01flyotoseb"
+        },
+        {
+          "n": 4,
+          "title": "Je peux me retenir, vous savez ?",
+          "id": "y76bco0ahhg3"
+        },
+        {
+          "n": 5,
+          "title": "C'est le pied",
+          "id": "ee9o9m1ve80y"
+        },
+        {
+          "n": 6,
+          "title": "Mon premier festival",
+          "id": "jgopgxywpb9d"
+        },
+        {
+          "n": 7,
+          "title": "Je déteste les beaux gosses",
+          "id": "jtvxuzixddd6"
+        },
+        {
+          "n": 8,
+          "title": "Je fais pas ça pour m'amuser",
+          "id": "6zuu0am9upk7"
+        },
+        {
+          "n": 9,
+          "title": "Une fille pratique",
+          "id": "vzgidikovz8s"
+        },
+        {
+          "n": 10,
+          "title": "Contrairement à un faux noble",
+          "id": "0xv2c2017txp"
+        },
+        {
+          "n": 11,
+          "title": "Ce qui est en mon pouvoir",
+          "id": "q55quvl62cxk"
+        },
+        {
+          "n": 12,
+          "title": "Même si cet univers de jeu de drague est dur",
+          "id": "32mamxknbze8"
+        }
+      ]
+    },
+    "2": {
+      "label": "Saison 2",
+      "title": "Saison 2",
+      "episodes": [
+        {
+          "n": 1,
+          "title": "Il n'y a que l'amour qui peut sauver le monde",
+          "id": "sn4q814exkpi"
+        },
+        {
+          "n": 2,
+          "title": "Vous aimez la beauté de la destruction ?",
+          "id": "szgpzfy1a65q"
+        },
+        {
+          "n": 3,
+          "title": "Hé, sale mioche !",
+          "id": "7i93hd71ixqx"
+        },
+        {
+          "n": 4,
+          "title": "Au pire, je m'échappe quand je veux",
+          "id": "scwp94xt0hvv"
+        },
+        {
+          "n": 5,
+          "title": "J'aime les faux-semblants",
+          "id": "gzxki821h3k6"
+        },
+        {
+          "n": 6,
+          "title": "Sans ça, je m'enfuis",
+          "id": "t8l3j948q31m"
+        },
+        {
+          "n": 7,
+          "title": "Ferme ta sale gueule, racaille",
+          "id": "kvq9j48tnxv7"
+        },
+        {
+          "n": 8,
+          "title": "Vous ne pouvez pas quantifier l’amour !",
+          "id": "8i9y528h68y8"
+        },
+        {
+          "n": 9,
+          "title": "Livie....",
+          "id": "kjf37kjxc1ce"
+        },
+        {
+          "n": 10,
+          "title": "Ils frappent là où ça fait mal",
+          "id": "7ul09ej85vh2"
+        },
+        {
+          "n": 11,
+          "title": "Je m'en fiche !",
+          "id": "lai27k6efb2i"
+        },
+        {
+          "n": 12,
+          "title": "Ce monde est dur pour les foules",
+          "id": "e928xhjk77p8"
+        }
+      ]
+    }
+  },
+  "sourceUrl": "https://anime-sama.to/catalogue/trapped-in-a-dating-sim-the-world-of-otome-games-is-tough-for-mobs/",
+  "tmdbId": 139512
+}

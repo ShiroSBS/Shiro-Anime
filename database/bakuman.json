@@ -1,0 +1,321 @@
+{
+  "id": "bakuman",
+  "title": "Bakuman",
+  "poster": "https://image.tmdb.org/t/p/w780/fwch4T5aUDPuJ6zUzkub8prfhtI.jpg",
+  "banner": "https://image.tmdb.org/t/p/original/ykRIm63qSZiYqWbZZzBMe9EFGYY.jpg",
+  "bannerFallback": "https://image.tmdb.org/t/p/w780/fwch4T5aUDPuJ6zUzkub8prfhtI.jpg",
+  "description": "Moritaka Mashiro est un étudiant de neuvième année qui a un talent inné pour le dessin et Akito Takagi, le meilleur élève de sa classe veut devenir mangaka.\nAprès beaucoup d'argumentation, Takagi convainc Mashiro de s'associer pour créer ensemble le meilleur manga que le Japon n'ait jamais eu.\nTakagi avec son don pour l'écriture espère devenir un très grand mangaka et Mashiro avec son talent pour le dessin espère se marier avec la fille de ses rêves, Azuki Miho.",
+  "genres": [
+    "Comédie",
+    "Drame",
+    "Romance",
+    "School Life",
+    "Shônen",
+    "Slice of Life"
+  ],
+  "rating": "7.9",
+  "year": "2010",
+  "status": "termine",
+  "statusLabel": "Terminé",
+  "heroTitle": "Bakuman",
+  "stats": [
+    {
+      "v": "2",
+      "l": "Saisons"
+    },
+    {
+      "v": "7.9",
+      "l": "Note"
+    },
+    {
+      "v": "2010",
+      "l": "Année"
+    },
+    {
+      "v": "24 min",
+      "l": "Durée / ép."
+    }
+  ],
+  "heroMeta": [
+    {
+      "icon": "⭐",
+      "text": "7.9"
+    },
+    {
+      "text": "🎬 2 Saisons · 50 Éps"
+    },
+    {
+      "text": "📅 2010"
+    },
+    {
+      "color": "#94a3b8",
+      "text": "● Terminé"
+    }
+  ],
+  "seasons": {
+    "1": {
+      "label": "Saison 1",
+      "title": "Saison 1",
+      "episodes": [
+        {
+          "n": 1,
+          "title": "Rêve et Réalité",
+          "id": "knfrkcqg1qxj"
+        },
+        {
+          "n": 2,
+          "title": "Idiots et intelligents",
+          "id": "x87t4qqb8ykh"
+        },
+        {
+          "n": 3,
+          "title": "Parents et enfants",
+          "id": "ria4e0asedj8"
+        },
+        {
+          "n": 4,
+          "title": "Temps et clé",
+          "id": "il4wgv35jnxq"
+        },
+        {
+          "n": 5,
+          "title": "Été et Story-boards",
+          "id": "vale3g70vcvg"
+        },
+        {
+          "n": 6,
+          "title": "Carotte et Bâton",
+          "id": "42qkubzw90oh"
+        },
+        {
+          "n": 7,
+          "title": "Larmes et larmes",
+          "id": "k663ae5iahnm"
+        },
+        {
+          "n": 8,
+          "title": "Anxiété et Espoir",
+          "id": "bteadaa42f1j"
+        },
+        {
+          "n": 9,
+          "title": "Regret et compréhension",
+          "id": "6izh32x2wbku"
+        },
+        {
+          "n": 10,
+          "title": "Dix et deux",
+          "id": "o5aabcpi6p4b"
+        },
+        {
+          "n": 11,
+          "title": "Chocolat et Next !",
+          "id": "24hyndxnjbgj"
+        },
+        {
+          "n": 12,
+          "title": "Festin et fin de collège",
+          "id": "xeybo6k3cou7"
+        },
+        {
+          "n": 13,
+          "title": "Premiers résultats et résultats harmonisés",
+          "id": "nu59ew40s4s6"
+        },
+        {
+          "n": 14,
+          "title": "Combat et imitation",
+          "id": "tmp1pbcr2hj5"
+        },
+        {
+          "n": 15,
+          "title": "Débuts et impatience",
+          "id": "wpaueudirp74"
+        },
+        {
+          "n": 16,
+          "title": "Mur et baiser",
+          "id": "ef1wc2kmsaf2"
+        },
+        {
+          "n": 17,
+          "title": "Grosse tête et gentillesse",
+          "id": "vhc1ptsqvu2b"
+        },
+        {
+          "n": 18,
+          "title": "Jalousie et amour",
+          "id": "jn8uiu0kazmv"
+        },
+        {
+          "n": 19,
+          "title": "Deux et un",
+          "id": "r8i9l3k5e5w3"
+        },
+        {
+          "n": 20,
+          "title": "Collaboration et conditions",
+          "id": "6235x02i01ar"
+        },
+        {
+          "n": 21,
+          "title": "Littérature et musique",
+          "id": "mqrsv2ju2rfv"
+        },
+        {
+          "n": 22,
+          "title": "Union et rupture",
+          "id": "v3tysbq1ehgm"
+        },
+        {
+          "n": 23,
+          "title": "Mardi et Vendredi",
+          "id": "8qt0gaus5oao"
+        },
+        {
+          "n": 24,
+          "title": "Téléphone et veille au soir",
+          "id": "l9ko8br8ptwp"
+        },
+        {
+          "n": 25,
+          "title": "Oui et non",
+          "id": "cwqt7phxo59s"
+        }
+      ]
+    },
+    "2": {
+      "label": "Saison 2",
+      "title": "Saison 2",
+      "episodes": [
+        {
+          "n": 1,
+          "title": "Silence et Banquet",
+          "id": "n8eoc8wh5rw9"
+        },
+        {
+          "n": 2,
+          "title": "Anthologie et Album photo",
+          "id": "mg8jfp5s305m"
+        },
+        {
+          "n": 3,
+          "title": "Fenêtre et Neige",
+          "id": "2870uq82ntam"
+        },
+        {
+          "n": 4,
+          "title": "Mesures chocs et patience",
+          "id": "0a9db250m2ud"
+        },
+        {
+          "n": 5,
+          "title": "Rire et Dialogues",
+          "id": "q9lc6zr44qxp"
+        },
+        {
+          "n": 6,
+          "title": "Maladie et Détermination",
+          "id": "umi8rasxdwpt"
+        },
+        {
+          "n": 7,
+          "title": "Survie et Interruption",
+          "id": "q82r5m93438i"
+        },
+        {
+          "n": 8,
+          "title": "Rappel et Appel",
+          "id": "n11gofn2zxtn"
+        },
+        {
+          "n": 9,
+          "title": "Redémarrage et Chute",
+          "id": "1va4odlyneu0"
+        },
+        {
+          "n": 10,
+          "title": "Gags et Sérieux",
+          "id": "87gyju33ruzh"
+        },
+        {
+          "n": 11,
+          "title": "Manga et Jeunesse",
+          "id": "jesq4jlifehz"
+        },
+        {
+          "n": 12,
+          "title": "Expérience et Données",
+          "id": "uqoq270nkr05"
+        },
+        {
+          "n": 13,
+          "title": "Alliance et Condisciples",
+          "id": "m8qfjbwcm8n1"
+        },
+        {
+          "n": 14,
+          "title": "Doute et Confiance",
+          "id": "a87fzq3my596"
+        },
+        {
+          "n": 15,
+          "title": "Singe et Mariage",
+          "id": "04thi7u8i8i9"
+        },
+        {
+          "n": 16,
+          "title": "Prince et Sauveur",
+          "id": "ht6bael8jciq"
+        },
+        {
+          "n": 17,
+          "title": "Relation spéciale et Campagne",
+          "id": "ehoeuavlu0bg"
+        },
+        {
+          "n": 18,
+          "title": "Protestation et Rugissement",
+          "id": "nbtotx0gg2l3"
+        },
+        {
+          "n": 19,
+          "title": "Destin et Étoile",
+          "id": "fnlklyb36kvb"
+        },
+        {
+          "n": 20,
+          "title": "Adoration et Refus",
+          "id": "izqdgu5bkcx6"
+        },
+        {
+          "n": 21,
+          "title": "Égoïsme et Conseil",
+          "id": "lakosnomtrgs"
+        },
+        {
+          "n": 22,
+          "title": "Indices et Mieux",
+          "id": "y1ouzg8jsq6u"
+        },
+        {
+          "n": 23,
+          "title": "Crimes parfaits et Premier contrôle",
+          "id": "62dcss2x3aig"
+        },
+        {
+          "n": 24,
+          "title": "Expressivité et Imagination",
+          "id": "7oytequlizh9"
+        },
+        {
+          "n": 25,
+          "title": "Votes et Diagrammes",
+          "id": "4exjjim777fp"
+        }
+      ]
+    }
+  },
+  "sourceUrl": "https://anime-sama.to/catalogue/bakuman/",
+  "tmdbId": 36041
+}

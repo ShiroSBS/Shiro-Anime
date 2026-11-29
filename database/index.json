@@ -1182,5 +1182,26 @@
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
     "banner": "https://image.tmdb.org/t/p/w1280/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
+  },
+  {
+    "id": "another",
+    "title": "Another",
+    "description": "En 1972, dans l'établissement de Yomiyama au Japon, un jeune nommé Misaki Yomiyama meurt dans un accident mystérieux. Ses camarades de la classe 3-3, très attristés et ne voulant pas y croire, décident de faire comme si il était encore en vie jusqu'à la fin de l'année, lors de la remise des diplômes. C'est alors le début d'une longue histoire...",
+    "genres": [
+      "Horreur",
+      "Mystère",
+      "Psychologique",
+      "School Life",
+      "Seinen",
+      "Surnaturel",
+      "Drame",
+      "Thriller"
+    ],
+    "rating": "7.1",
+    "year": "2012",
+    "status": "termine",
+    "statusLabel": "Terminé",
+    "poster": "https://image.tmdb.org/t/p/w780/h3YyESKtOy7Rrv7zymyF9kfpz7T.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/lL0rMeVqiOyVwmft6oPKQKbDYr6.jpg"
   }
 ]

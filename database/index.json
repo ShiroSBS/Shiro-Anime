@@ -1262,5 +1262,23 @@
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/cyCMX96AoqT9igMbE0a6njreAEd.jpg",
     "banner": "https://image.tmdb.org/t/p/w1280/wNDzc5QsyWTvt9ZCpwNU4VJLymE.jpg"
+  },
+  {
+    "id": "food-wars",
+    "title": "Food Wars",
+    "description": "Sôma Yukihira, 15 ans, rêve de surpasser son père Jôichirô, cuisinier de talent, et de reprendre le petit restaurant familial. Pour lui, son avenir est tout tracé : dès qu'il terminera sa dernière année de collège, il s'investira à plein temps dans le restaurant. Malheureusement, son père en décide autrement lorsqu'il accepte un travail à New York, dans un grand hôtel. Avant de partir, il oriente Sôma vers un prestigieux lycée, qui forme les meilleurs cuisiniers du Japon. Mais l'établissement est réputé extrêmement difficile et seuls 10% des élèves réussissent à y obtenir un diplôme. Mais Sôma, motivé par son père, a bien l'intention de faire partie des meilleurs.",
+    "genres": [
+      "Comédie",
+      "Ecchi",
+      "Romance",
+      "School Life",
+      "Drame"
+    ],
+    "rating": "7.8",
+    "year": "2015",
+    "status": "termine",
+    "statusLabel": "Terminé",
+    "poster": "https://image.tmdb.org/t/p/w780/eAQHqcJXP0FBzXvQkIV5g5ZueZb.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/bx5aQGsWOYfvNhVGmuLD0ztGqX3.jpg"
   }
 ]

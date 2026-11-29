@@ -1302,5 +1302,34 @@
     "statusLabel": "En cours",
     "poster": "https://image.tmdb.org/t/p/w780/m9e7chRW8Q8Go1Dv00RCUHbMoNe.jpg",
     "banner": "https://image.tmdb.org/t/p/w1280/p2eZlGwd8OjkWpwD2hSoBiIlHBZ.jpg"
+  },
+  {
+    "id": "trapped-in-a-dating-sim-the-world-of-otome-games-is-tough-for-mobs",
+    "title": "Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs",
+    "description": "Leon, un ancien ouvrier japonais, a été réincarné dans le monde d'un 'otome game'. Dans ce monde, les femmes dominent les hommes et ces derniers ne sont considérés que comme du 'bétail'. Les seules exceptions concernent un groupe de beaux jeunes hommes dirigés par le prince. Malgré tout, Leon possède une arme : ses connaissances de son ancienne vie où sa sœur l'avait forcé à terminer un jeu se déroulant dans ce nouveau monde. Leon, voulant tout simplement vivre à la campagne, va utiliser ce savoir pour déclencher une violente révolte contre les femmes et les hommes séduisants.",
+    "genres": [
+      "Action",
+      "Aventure",
+      "Comédie",
+      "Drame",
+      "Ecchi",
+      "Fantasy",
+      "Romance",
+      "School Life",
+      "Science",
+      "fiction",
+      "Isekai",
+      "Autre monde",
+      "Harem",
+      "Réincarnation / Transmigration",
+      "Fantastique",
+      "Mechas"
+    ],
+    "rating": "7.1",
+    "year": "2022",
+    "status": "termine",
+    "statusLabel": "Terminé",
+    "poster": "https://image.tmdb.org/t/p/w780/r8BjELAxhiddM0xc3tdj3ID8VMO.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/c0oFoz7PttzMLsQOQn54Lcu8V9d.jpg"
   }
 ]

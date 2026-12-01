@@ -1430,5 +1430,29 @@
     "poster": "https://image.tmdb.org/t/p/w780/8v2CVrPNC1pO0osxbia4FopGtLe.jpg",
     "banner": "https://image.tmdb.org/t/p/w1280/wZ7GS3eVx0I3EcpN8KNmM5vlHgS.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/abDVECJTRahz05Z64jkhasNN1fm.png"
+  },
+  {
+    "id": "my-dress-up-darling",
+    "title": "My Dress-Up Darling",
+    "description": "Wakana Gojo est un lycéen solitaire. Son rêve est de devenir artisan et de fabriquer les poupées traditionnelles pour le Hina Matsuri. Mais comme cette passion n'est pas très virile, il la cache et ne se fait pas remarquer. Jusqu'au jour où Marine Kitagawa, la fille la plus populaire du lycée, le voit se servir d'une machine à coudre ! Contre toute attente elle lui demande de devenir son couturier pour réaliser... des tenues de cosplay !",
+    "genres": [
+      "Comédie",
+      "Ecchi",
+      "Romance",
+      "School Life",
+      "Slice of Life",
+      "Adolescence",
+      "Cosplay",
+      "Couture",
+      "Otaku",
+      "Drame"
+    ],
+    "rating": "8.0",
+    "year": "2022",
+    "status": "termine",
+    "statusLabel": "Terminé",
+    "poster": "https://image.tmdb.org/t/p/w780/A6mxBwvvv63JXZm3xXKv4SugE0L.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/sxBC3GJI1PZXpwb0xAYRxLL4nja.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/hLSAYKSbDqj4kkPNamBOTt5alD5.png"
   }
 ]

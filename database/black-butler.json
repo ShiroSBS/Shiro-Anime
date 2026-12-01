@@ -1,0 +1,444 @@
+{
+  "id": "black-butler",
+  "title": "Black Butler",
+  "poster": "https://image.tmdb.org/t/p/w780/jXq8gVFNV5GO7AE3OkfZB2LNHAl.jpg",
+  "banner": "https://image.tmdb.org/t/p/original/wBJhKrPaGWyq9SwjeJf5z8jrolN.jpg",
+  "bannerFallback": "https://image.tmdb.org/t/p/w780/jXq8gVFNV5GO7AE3OkfZB2LNHAl.jpg",
+  "description": "Lorsqu'on le regarde au début, ce manoir perdu dans la campagne de Londres parait tout à fait normal.\nMais ce manoir est habité par des personnes pour le moins étranges : Ciel Phantomhive (Funtomhive) jeune maître de 12 ans, industriel hors-pair à la tête de la famille la plus redoutée de l'Angleterre ; un majordome démoniaque, Sebastian Michaelis, doué pour les tâches ménagères comme pour les arts martiaux ; un maître d'hôtel, Tanaka, qui ne sait rien faire d'autre que boire du saké et dire \"oh oh oh\" ; un cuisinier aux plats douteux, Bard, ne sachant cuisiner sa viande qu'au lance-flammes ; une servante, May Lin, tellement maladroite qu'elle pourrait vous tuer sans le vouloir ; et un jardinier, Finnian, à la force surhumaine, qui se croit à démolition land qui ne sait donc entretenir un jardin qu'en le dévastant.\nEt lorsque tout ce petit monde a affaire à des personnages aussi peu recommandable que Jack L'éventreur, forcément, ça fait tâche...",
+  "genres": [
+    "Historique",
+    "Mystère",
+    "Surnaturel",
+    "Comédie",
+    "Drame",
+    "Science",
+    "fiction",
+    "Fantastique",
+    "Action",
+    "Fantasy"
+  ],
+  "rating": "7.2",
+  "year": "2008",
+  "status": "termine",
+  "statusLabel": "Terminé",
+  "heroTitle": "Black Butler",
+  "stats": [
+    {
+      "v": "5",
+      "l": "Saisons"
+    },
+    {
+      "v": "7.2",
+      "l": "Note"
+    },
+    {
+      "v": "2008",
+      "l": "Année"
+    },
+    {
+      "v": "24 min",
+      "l": "Durée / ép."
+    }
+  ],
+  "heroMeta": [
+    {
+      "icon": "⭐",
+      "text": "7.2"
+    },
+    {
+      "text": "🎬 5 Saisons · 70 Éps"
+    },
+    {
+      "text": "📅 2008"
+    },
+    {
+      "color": "#94a3b8",
+      "text": "● Terminé"
+    }
+  ],
+  "seasons": {
+    "1": {
+      "label": "Saison 1",
+      "title": "Saison 1",
+      "episodes": [
+        {
+          "n": 1,
+          "title": "Le majordome habile",
+          "id": "qurrbqo4ars5"
+        },
+        {
+          "n": 2,
+          "title": "Le plus fort des majordomes",
+          "id": "xlstbmoe3x71"
+        },
+        {
+          "n": 3,
+          "title": "Le majordome omnipotent",
+          "id": "u8hldy5a9pve"
+        },
+        {
+          "n": 4,
+          "title": "Le majordome est extravagant",
+          "id": "nanx1ds6tbr4"
+        },
+        {
+          "n": 5,
+          "title": "Rencontre avec un majordome",
+          "id": "02komo1ugsam"
+        },
+        {
+          "n": 6,
+          "title": "Le majordome aux funérailles",
+          "id": "us8mog92815t"
+        },
+        {
+          "n": 7,
+          "title": "Le majordome s'amuse",
+          "id": "smr982afg7ua"
+        },
+        {
+          "n": 8,
+          "title": "Le majordome dompteur",
+          "id": "o6rukhs211l5"
+        },
+        {
+          "n": 9,
+          "title": "Le majordome Illusioniste",
+          "id": "vk3cw8na4tv3"
+        },
+        {
+          "n": 10,
+          "title": "Le majordome sur glace",
+          "id": "znmsmbygiept"
+        },
+        {
+          "n": 11,
+          "title": "Le majordome imposteur",
+          "id": "0aflzgbu7hz5"
+        },
+        {
+          "n": 12,
+          "title": "Le majordome se sent seul",
+          "id": "burwvpvfbat5"
+        },
+        {
+          "n": 13,
+          "title": "Le majordome et les parasites",
+          "id": "q8d6ecib0v3p"
+        },
+        {
+          "n": 14,
+          "title": "Ce majordome, quel talent !",
+          "id": "wr4lckscfewu"
+        },
+        {
+          "n": 15,
+          "title": "Majordome contre majordome",
+          "id": "9w9q1qmrxshn"
+        },
+        {
+          "n": 16,
+          "title": "Le majordome et le château abandonné",
+          "id": "q0ylxavfsu1h"
+        },
+        {
+          "n": 17,
+          "title": "Le majordome touché par la grâce",
+          "id": "6f9mfczru0e9"
+        },
+        {
+          "n": 18,
+          "title": "Le majordome sur tous les fronts",
+          "id": "4fhmegem5wed"
+        },
+        {
+          "n": 19,
+          "title": "Le majordome emprisonné",
+          "id": "3fcgdy15yads"
+        },
+        {
+          "n": 20,
+          "title": "Le majordome fugitif",
+          "id": "a62xt7uxkgop"
+        },
+        {
+          "n": 21,
+          "title": "Le majordome recruteur",
+          "id": "vu0e8uyawia3"
+        },
+        {
+          "n": 22,
+          "title": "Le majordome se rebiffe",
+          "id": "0o55hfidudgd"
+        },
+        {
+          "n": 23,
+          "title": "Le majordome incendiaire",
+          "id": "5jntposq1tgq"
+        },
+        {
+          "n": 24,
+          "title": "Le majordome volubile",
+          "id": "f1n6xdv48lim"
+        }
+      ]
+    },
+    "2": {
+      "label": "Saison 2",
+      "title": "Saison 2",
+      "episodes": [
+        {
+          "n": 1,
+          "title": "Le majordome en noir",
+          "id": "7h9jeikjcpwx"
+        },
+        {
+          "n": 2,
+          "title": "Le majordome solitaire",
+          "id": "2q75nmjs7zlz"
+        },
+        {
+          "n": 3,
+          "title": "Le majordome et la femme",
+          "id": "sh09sz0tc67j"
+        },
+        {
+          "n": 4,
+          "title": "Le majordome terroriste",
+          "id": "5zlqgid0axly"
+        },
+        {
+          "n": 5,
+          "title": "Pas de majordome sans fumée",
+          "id": "g0fn1avjjdb1"
+        },
+        {
+          "n": 6,
+          "title": "Le majordome de la nuit",
+          "id": "yduptnn86v09"
+        },
+        {
+          "n": 7,
+          "title": "Le majordome tueur",
+          "id": "2y0rwvj3yutt"
+        },
+        {
+          "n": 8,
+          "title": "Le majordome s'épanche",
+          "id": "wttd8vgqi33q"
+        },
+        {
+          "n": 9,
+          "title": "Le majordome faussaire",
+          "id": "783huvwdeal1"
+        },
+        {
+          "n": 10,
+          "title": "Le majordome à néant",
+          "id": "7s6m56r7f1xh"
+        },
+        {
+          "n": 11,
+          "title": "Le majordome à la croisée des chemins",
+          "id": "zyqria6s9d72"
+        },
+        {
+          "n": 12,
+          "title": "Majordome noir",
+          "id": "4cxod75zeyy4"
+        }
+      ]
+    },
+    "3": {
+      "label": "Saison 3",
+      "title": "Saison 3",
+      "episodes": [
+        {
+          "n": 1,
+          "title": "Le majordome fait les présentations",
+          "id": "hth61tjqyrrb"
+        },
+        {
+          "n": 2,
+          "title": "Le majordome sur scène",
+          "id": "7uu6uwcoa9wv"
+        },
+        {
+          "n": 3,
+          "title": "Le majordome est embauché",
+          "id": "yu1ylsrrd20j"
+        },
+        {
+          "n": 4,
+          "title": "Le majordome a un collègue",
+          "id": "emi5lccjs0ge"
+        },
+        {
+          "n": 5,
+          "title": "Le majordome volant",
+          "id": "g9fpeb9kqd8g"
+        },
+        {
+          "n": 6,
+          "title": "Le majordome négocie",
+          "id": "k7kzrjwvw7k7"
+        },
+        {
+          "n": 7,
+          "title": "Le majordome cajole",
+          "id": "2cj5iicl62s0"
+        },
+        {
+          "n": 8,
+          "title": "Le majordome sourit",
+          "id": "jlolp8gv2um1"
+        },
+        {
+          "n": 9,
+          "title": "Le majordome serein",
+          "id": "86c71k1b1wi9"
+        },
+        {
+          "n": 10,
+          "title": "Le majordome s'exécute",
+          "id": "4odecxeo3ccd"
+        }
+      ]
+    },
+    "4": {
+      "label": "Saison 4",
+      "title": "Saison 4",
+      "episodes": [
+        {
+          "n": 1,
+          "title": "Le majordome va à l’école",
+          "id": "k2i500g3bvp3"
+        },
+        {
+          "n": 2,
+          "title": "Le majordome se déguise",
+          "id": "eyaxvfsfgoco"
+        },
+        {
+          "n": 3,
+          "title": "Le majordome complote",
+          "id": "2ksyp6agtkkk"
+        },
+        {
+          "n": 4,
+          "title": "Le majordome est de connivence",
+          "id": "z6hw7n12tm7p"
+        },
+        {
+          "n": 5,
+          "title": "Le majordome fait son entrée",
+          "id": "a4tuutg91ej6"
+        },
+        {
+          "n": 6,
+          "title": "Le majordome manœuvre",
+          "id": "5n2zrj75pobb"
+        },
+        {
+          "n": 7,
+          "title": "Le majordome est en finale",
+          "id": "sdiwonu8mvmj"
+        },
+        {
+          "n": 8,
+          "title": "Le majordome met le verrou",
+          "id": "5jhl64keu99a"
+        },
+        {
+          "n": 9,
+          "title": "Le majordome rit aux éclats",
+          "id": "s0cex6alzhh5"
+        },
+        {
+          "n": 10,
+          "title": "Le majordome donne son accord",
+          "id": "urjboxa5r8qr"
+        },
+        {
+          "n": 11,
+          "title": "Le majordome glisse",
+          "id": "9g11wut761si"
+        }
+      ]
+    },
+    "5": {
+      "label": "Saison 5",
+      "title": "Saison 5",
+      "episodes": [
+        {
+          "n": 1,
+          "title": "Le majordome enquête",
+          "id": "l44c0cnij1a6"
+        },
+        {
+          "n": 2,
+          "title": "Le majordome sonne le tocsin",
+          "id": "s0exm4zr9bi7"
+        },
+        {
+          "n": 3,
+          "title": "Le majordome est de service",
+          "id": "9u4y98xq2oeu"
+        },
+        {
+          "n": 4,
+          "title": "Le majordome apporte des changements",
+          "id": "5reqbtgdljiz"
+        },
+        {
+          "n": 5,
+          "title": "Le majordome descend",
+          "id": "tw9k5iul6mp4"
+        },
+        {
+          "n": 6,
+          "title": "Le majordome désespère",
+          "id": "sudryohdrxon"
+        },
+        {
+          "n": 7,
+          "title": "Le majordome encourageant",
+          "id": "ngheuojbon2y"
+        },
+        {
+          "n": 8,
+          "title": "Le majordome furieux",
+          "id": "bw45s3slj1lo"
+        },
+        {
+          "n": 9,
+          "title": "Le majordome à la croisée des chemins",
+          "id": "gw5e48ai301p"
+        },
+        {
+          "n": 10,
+          "title": "Le majordome fait le ménage",
+          "id": "fwp5vwk2n2om"
+        },
+        {
+          "n": 11,
+          "title": "Le majordome ne sait pas tout",
+          "id": "aonc8pp4aqke"
+        },
+        {
+          "n": 12,
+          "title": "Le majordome en visite",
+          "id": "p126yavfgs1t"
+        },
+        {
+          "n": 13,
+          "title": "Le majordome sous l’eau",
+          "id": "xgy36h6kdf16"
+        }
+      ]
+    }
+  },
+  "sourceUrl": "https://anime-sama.to/catalogue/black-butler/",
+  "tmdbId": 50712,
+  "logo": "https://image.tmdb.org/t/p/w500/l1FWEDtBoxHmBcIaXcKS5AEtHOj.png"
+}

@@ -18,7 +18,8 @@
       "Fantastique"
     ],
     "description": "Saitama est un homme tout ce qu'il y a de plus banal, du moins, en apparence.\nEn effet, malgré sa carrure, plutôt frêle, c'est un super-héros redoutablement efficace puisqu'il terrasse tous ses ennemis en un seul coup !\n\nMalheureusement, cette puissance colossale est un problème pour Saitama, qui s'ennuie, et cherche désespérément un adversaire à sa mesure.",
-    "banner": "https://image.tmdb.org/t/p/w1280/s0w8JbuNNxL1YgaHeDWih12C3jG.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/s0w8JbuNNxL1YgaHeDWih12C3jG.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/s4c20xXgSDjbYAcpKchuWRU3zuR.png"
   },
   {
     "id": "naruto-shippuden",
@@ -39,7 +40,8 @@
       "Science",
       "Fiction",
       "Fantastique"
-    ]
+    ],
+    "logo": "https://image.tmdb.org/t/p/w500/qopvxH4C4YIoeJWss0EVLv13rgW.png"
   },
   {
     "id": "boruto",
@@ -57,7 +59,8 @@
       "Shônen",
       "Surnaturel",
       "Kaï"
-    ]
+    ],
+    "logo": "https://image.tmdb.org/t/p/w500/fLc6pr3c5XAZjOjUA7JjlE7e4OC.png"
   },
   {
     "id": "bleach",
@@ -76,7 +79,8 @@
       "Kaï",
       "Science",
       "Fiction"
-    ]
+    ],
+    "logo": "https://image.tmdb.org/t/p/w500/jEImh4O7mcYuwuAeryGZo3G6hg6.png"
   },
   {
     "id": "hunter-x-hunter",
@@ -100,7 +104,8 @@
       "Science",
       "Fiction",
       "Fantastique"
-    ]
+    ],
+    "logo": "https://image.tmdb.org/t/p/w500/jTzF5T8Ob6oZRinUCnhbLqrxFsM.png"
   },
   {
     "id": "death-note",
@@ -119,7 +124,8 @@
       "Science-Fiction"
     ],
     "description": "Light Yagami, un jeune étudiant surdoué, ramasse un jour le \"Death Note\", un carnet tenu auparavant par un shinigami (Dieu de la mort), Ryuk, qui apparemment s'ennuyait dans son monde.\nIl suffit d'écrire le nom d'une personne dans ce carnet, et celle-ci meurt (selon certaines conditions que le shinigami expliquera à Light lors de leur rencontre).\nC'est ainsi qu'avec le \"Death Note\" entre les mains, Light décide de débarrasser la planète de tous les criminels pour en faire un monde juste, un monde parfait.\nCependant, qui est-il pour juger les gens ? Il devient donc le pire criminel recherché de toute la planète...",
-    "banner": "https://i.imgur.com/AaoISy0.jpeg"
+    "banner": "https://i.imgur.com/AaoISy0.jpeg",
+    "logo": "https://image.tmdb.org/t/p/w500/mbDyY5qEDKVQNvuHk71OvxH8Cjg.png"
   },
   {
     "id": "fullmetal-alchemist-brotherhood",
@@ -140,7 +146,8 @@
       "Fantastique"
     ],
     "description": "Cette version est une seconde adaptation du manga de Hiromu Arakawa. Elle est bien plus fidèle au manga que la précédente version, et le design change quelque peu.\n\nEdward Elric et son frère Alphonse Elric sont de jeunes Alchimistes. En tentant de ramener leur mère à la vie, ils ont payé un lourd tribut, et ils tentent désormais de récupérer ce qu'ils ont perdu. Pour cela, Edward est devenu Alchimiste d'État : le Fullmetal Alchemist. Mais au cours de leurs recherches, bien des épreuves attendent les deux frères et des êtres étranges : les Homonculus, les poursuivent.",
-    "banner": "https://image.tmdb.org/t/p/original/97cicAYWu4cc0TyXJoDQiMmWI2t.jpg"
+    "banner": "https://image.tmdb.org/t/p/original/97cicAYWu4cc0TyXJoDQiMmWI2t.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/1uxD6336yvySlaNqAuCl5XuGt3U.png"
   },
   {
     "id": "l-attaque-des-titans",
@@ -156,7 +163,8 @@
       "Fantastique",
       "Action",
       "Aventure"
-    ]
+    ],
+    "logo": "https://image.tmdb.org/t/p/w500/eHMfVTIwen9anB4HuvQlFRGZFms.png"
   },
   {
     "id": "vinland-saga",
@@ -177,7 +185,8 @@
       "Médiéval",
       "Vengeance",
       "Viking"
-    ]
+    ],
+    "logo": "https://image.tmdb.org/t/p/w500/3gRatXdgLfzYU9q9WRwuQaIvpGQ.png"
   },
   {
     "id": "dragon-ball-z",
@@ -206,7 +215,8 @@
       "Tournois",
       "Kaï",
       "Fantastique"
-    ]
+    ],
+    "logo": "https://image.tmdb.org/t/p/w500/yMoktMFgvqnsQ1Pii9xwturAHx4.png"
   },
   {
     "id": "code-geass",
@@ -229,7 +239,8 @@
       "Aventure"
     ],
     "description": "Le 10 juin 2010 du calendrier impérial, le Nouvel Empire de Britannia a écrasé les forces japonaises et a conquis le pays en moins d'un mois grâce à ses mechas nommés Knightmare. Le Japon a perdu sa liberté et a été renommé Zone 11 tandis que les japonais ont perdu leur identité et sont appelés \"Elevens\". Ces derniers sont forcés de vivre dans des ghettos tandis que les colons britanniens occupent la majeure partie du territoire. Pourtant, des mouvements rebelles naissent et les nationalistes japonais continuent la lutte pour l'indépendance.\n\nUn jeune homme nommé Lelouch s'est juré de détruire l'empire de Britannia depuis que son père, l'empereur lui-même, n'a rien fait pour pourchasser les terroristes qui ont tué sa mère et estropié sa jeune sœur. Sept ans plus tard, lors d'une altercation entre les deux camps, il rencontre un groupe de rebelles Elevens qui ont volé un secret militaire : une mystérieuse jeune fille. En entrant en contact avec elle, Lelouch obtient le Geass, un pouvoir qui lui permet de contrôler la pensée de toutes les personnes qui croisent son regard, mais qui ne fonctionne qu'une seule fois sur chacune d'elles. Grâce à ce pouvoir, Lelouch va pouvoir mener le combats qu'il a toujours voulu contre Brittania et poursuivre ses deux rêves : venger sa mère et créer un monde où sa sœur pourra vivre en paix.",
-    "banner": "https://image.tmdb.org/t/p/original/5hS2OIuZSKGkR8R5l3bY5zh04Ce.jpg"
+    "banner": "https://image.tmdb.org/t/p/original/5hS2OIuZSKGkR8R5l3bY5zh04Ce.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/q1AHD0oorRWXmlyZ1njjVBZJQ8.png"
   },
   {
     "id": "demon-slayer",
@@ -250,7 +261,8 @@
       "Fiction"
     ],
     "description": "Depuis les temps anciens, il existe des rumeurs concernant des démons mangeurs d'hommes qui se cachent dans les bois. Pour cette raison, les citadins locaux ne s'y aventurent jamais la nuit. La légende raconte aussi qu'un tueur de démons déambule la nuit, chassant ces démons assoiffés de sang. Pour le jeune Tanjirô, ces rumeurs vont bientôt devenir sa dure réalité ...\n\nDepuis la mort de son père, Tanjirô a pris sur lui pour subvenir aux besoins de sa famille. Malgré cette tragédie, ils réussissent à trouver un peu de bonheur au quotidien.\n\nCependant, ce peu de bonheur se retrouve détruit le jour où Tanjirô découvre que sa famille s'est fait massacrer et que la seule survivante, sa sœur Nezuko, est devenue un démon. À sa grande surprise, Nezuko montre encore des signes d'émotion et de pensées humaines. Ainsi, commence la dure tâche de Tanjirô, celle de combattre les démons et de faire redevenir sa sœur humaine.",
-    "banner": "https://image.tmdb.org/t/p/original/nTvM4mhqNlHIvUkI1gVnW6XP7GG.jpg"
+    "banner": "https://image.tmdb.org/t/p/original/nTvM4mhqNlHIvUkI1gVnW6XP7GG.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/ecghlDeabR3X3Vv8tXIOeXHQvQe.png"
   },
   {
     "id": "my-hero-academia",
@@ -269,7 +281,8 @@
       "Science",
       "Fiction",
       "Fantastique"
-    ]
+    ],
+    "logo": "https://image.tmdb.org/t/p/w500/ztteKox6S97uwEuEF2lsaFxaJmg.png"
   },
   {
     "id": "jojo-s-bizarre-adventure",
@@ -290,7 +303,8 @@
       "Fantastique"
     ],
     "description": "Angleterre 1868, Lord George Joestar, un noble anglais vient d'avoir un accident en calèche, les seuls survivants sont son fils et lui-même. Il revient à lui quelques temps après l'accident et remercie l'homme qui se trouvait près de lui, Dario Brando. Un homme peu scrupuleux aimant l'alcool et qui s'apprêtait à voler le Lord.\n\n12 ans plus tard, Dario meurt et envoie son fils Dio vivre chez les Joestar. Là-bas vit le fils du Lord, Jonathan Joestar, surnommé Jojo, rêvant de devenir un véritable gentleman. Jojo mène la belle vie et chaque jour est calme et paisible pour lui. Seulement l'arrivée de Dio va tout bouleverser. Dio veut prendre la place de Jojo et va tout faire pour l'anéantir moralement et devenir l'héritier de la fortune des Joestar. Leur destin à tous les deux n'en sera que plus lié avec un étrange masque aztèque aux capacités mystérieuses...",
-    "banner": "https://i.imgur.com/zNNcChk.jpeg"
+    "banner": "https://i.imgur.com/zNNcChk.jpeg",
+    "logo": "https://image.tmdb.org/t/p/w500/bfcHax3WxaoqiRXzCkKjmd2myR8.png"
   },
   {
     "id": "tokyo-ghoul",
@@ -313,7 +327,8 @@
       "Fantastique"
     ],
     "description": "Tokyo est devenue une ville cruelle et impitoyable, un endroit où des créatures vicieuses appelées «goules» existent aux côtés des humains. Les habitants de cette grande métropole vivent dans la peur constante de ces sauvages sanguinaires et de leur soif de chair humaine. Cependant, la plus grande menace que ces goules posent est leur capacité dangereuse à se faire passer pour des humains et de se fondre dans la société.\nL'histoire suit Ken Kaneki, un étudiant universitaire timide qui est immédiatement attiré par Rize Kamishiro, une lectrice avide comme lui.\nCependant, Rize n'est pas exactement ce qu'elle pretend être. Durant un rendez-vous, elle manque de tuer Kaneki en lui dévoilant sa nature de goule.\nIl survit grâce aux organes de Rize, greffés à la place de ceux qu'elle avait détruit en l'attaquant. Le jeune homme est désormais un hybride, mi-humain, mi-goule et va vivre un véritable enfer.",
-    "banner": "https://image.tmdb.org/t/p/w1280/jnwRlthXIgJB75Mt9GEl93Dczki.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/jnwRlthXIgJB75Mt9GEl93Dczki.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/9u3baMv9AZ9znK9ecPjQQVoyEl8.png"
   },
   {
     "id": "fairy-tail",
@@ -334,7 +349,8 @@
       "Science",
       "Fiction",
       "Fantastique"
-    ]
+    ],
+    "logo": "https://image.tmdb.org/t/p/w500/90pMH74Gm4o7IAXSpQtWp5J7jjq.png"
   },
   {
     "id": "jujutsu-kaisen",
@@ -358,7 +374,8 @@
       "Fantastique"
     ],
     "description": "Plus de 10 000 morts et disparus sont recensés chaque année au Japon. Les sentiments négatifs que relâchent les êtres humains sont en cause. Souffrance, regrets, humiliation : leur concentration dans un même endroit engendre des malédictions souvent mortelles...\nC'est ce que va découvrir Yuji Itadori, lycéen et membre du club d'occultisme. Il ne croit pas aux fantômes, mais il est doté d'une force physique hors norme qui représente un véritable atout pour les missions du groupe... jusqu'à ce que l'une d'elles prenne une mauvaise tournure. La relique qu'ils dénichent, le doigt découpé d'un démon millénaire, attire les monstres ! Sans réfléchir : le jeune homme avale la relique pour briser la malédiction ! Maintenant, il se trouve possédé par Ryômen Sukuna, le célèbre démon à deux visages. Cependant, contre toute attente, Yuji est toujours capable de garder le contrôle de son corps. Mais en dépit de cela, il est condamné à mort par l'organisation des exorcistes... Une décision qui ne pourra être repoussée qu'à une seule condition : trouver tous les doigts de Sukuna afin d'écarter la menace une bonne fois pour toutes !",
-    "banner": "https://image.tmdb.org/t/p/original/lthkKBLe1rX6iThgVFg22O02sJw.jpg"
+    "banner": "https://image.tmdb.org/t/p/original/lthkKBLe1rX6iThgVFg22O02sJw.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/tEmqJ1k4MdjuaKaetn8wGyZGcyC.png"
   },
   {
     "id": "one-piece",
@@ -375,7 +392,8 @@
       "Drame",
       "Fantastique",
       "Shônen"
-    ]
+    ],
+    "logo": "https://image.tmdb.org/t/p/w500/9F7daAmibx8ZHTE17CdM5FAwiHE.png"
   },
   {
     "id": "blue-lock",
@@ -395,7 +413,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/fcKH1NQzoTXiYO1OrhaFFwTKhBp.jpg",
-    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/137822-oevspckMGLuY.jpg"
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/137822-oevspckMGLuY.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/frZHsrVO7BjhfoHeWRBebKTU5u7.png"
   },
   {
     "id": "chainsaw-man",
@@ -419,7 +438,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/npdB6eFzizki0WaZ1OvKcJrWe97.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/5DUMPBSnHOZsbBv81GFXZXvDpo6.jpg"
+    "banner": "https://image.tmdb.org/t/p/original/5DUMPBSnHOZsbBv81GFXZXvDpo6.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/8X3AdUA5q3owusAXOiCOn3FwXUa.png"
   },
   {
     "id": "frieren",
@@ -443,7 +463,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/dqZENchTd7lp5zht7BdlqM7RBhD.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/rBOnrVlck7BIlGeWVlzYiZeg4l2.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/rBOnrVlck7BIlGeWVlzYiZeg4l2.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/yQuc8JcBxRWXfRHrNUSM47gCXOo.png"
   },
   {
     "id": "dandadan",
@@ -467,7 +488,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/6qfZAOEUFIrbUH3JvePclx1nXzz.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/uNTrRKIOyKYISthoeizghtXPEOK.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/uNTrRKIOyKYISthoeizghtXPEOK.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/epIhjEzJ5uJsH1kbYkklKwx6ogy.png"
   },
   {
     "id": "kaiju-n-8",
@@ -508,7 +530,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/7NAvPYPAu7MeHwP8E9sn81PqsRh.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/lysUnU6V0VfcthDbviuVlIqgHOR.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/lysUnU6V0VfcthDbviuVlIqgHOR.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/rEWhjQE3KVU6neMkCJ45tz6yh59.svg"
   },
   {
     "id": "oshi-no-ko",
@@ -529,7 +552,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/uA7ijeevw8CxM2GUe0T7zZ7WkRC.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/s76eYQi6hcAcOVYpVd9hofdyt11.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/s76eYQi6hcAcOVYpVd9hofdyt11.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/lxzrNYYgM51CtUAeXWzF5OMxiCF.png"
   },
   {
     "id": "fire-force",
@@ -551,7 +575,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/axws4rIfl3W2fcT7Pu81D8J1hHO.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/xkNnQ3IGGRQcXnl1zTb5H6Vb3SP.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/xkNnQ3IGGRQcXnl1zTb5H6Vb3SP.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/6eUepCwv6SXPsjnq0Bf2b0Ge3RB.png"
   },
   {
     "id": "dr-stone",
@@ -572,7 +597,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/xbZQ3fDl0y5mt0ARwfeyrgQ4JTw.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/lN13BPAEnc5iXmoxxBQHOZ1ScfZ.jpg"
+    "banner": "https://image.tmdb.org/t/p/original/lN13BPAEnc5iXmoxxBQHOZ1ScfZ.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/hnCHjH1xvqDDGLrt7vL7Ur0oy5c.png"
   },
   {
     "id": "hell-s-paradise",
@@ -592,7 +618,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/pFRJ03fBMWrfb0s7wdw4zLL3f38.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/cTvQ1cIqFvytOGlD65WV56jB4fQ.jpg"
+    "banner": "https://image.tmdb.org/t/p/original/cTvQ1cIqFvytOGlD65WV56jB4fQ.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/12gap9DNVqPvhwrAoa6W4mJj1Po.png"
   },
   {
     "id": "kingdom",
@@ -609,7 +636,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/sQ6nRFLRLFrpJu3fDs9D5EzlKh2.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/5CGM0vQpq0QBcslUXqoo0unlGPZ.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/5CGM0vQpq0QBcslUXqoo0unlGPZ.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/gnh6Z86afmvVGbPRoUOPpb2gknG.png"
   },
   {
     "id": "haikyuu",
@@ -628,7 +656,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/8WEr48swcqe89Zsy5sdrGCASlIg.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/zr1MDQCPVB5uJEHxiO6Tukn4OjH.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/zr1MDQCPVB5uJEHxiO6Tukn4OjH.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/p5FxSYg0sOqnOQqfT8LLFxDyfI6.png"
   },
   {
     "id": "kuroko-no-basket",
@@ -644,7 +673,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/xdLZ2M1BRE5B4juZ6piJZUIcsMf.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/fOyOP702oDeGyM2H4I8mQ5pdKne.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/fOyOP702oDeGyM2H4I8mQ5pdKne.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/5L5ZxmdUPFjEgXu9elG53dhtkII.png"
   },
   {
     "id": "cowboy-bebop",
@@ -665,7 +695,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/xDiXDfZwC6XYC6fxHI1jl3A3Ill.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/uSpF0TYSTTCubYVaOQeeVjLCvpc.jpg"
+    "banner": "https://image.tmdb.org/t/p/original/uSpF0TYSTTCubYVaOQeeVjLCvpc.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/6vmCfzkK9Skrhlccu0VtviIsVH0.png"
   },
   {
     "id": "mob-psycho-100",
@@ -690,7 +721,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/vR7hwaGQ0ySRoq1WobiNRaPs4WO.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/kP5duNJEbTfXpBs6CITsaZ88pQi.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/kP5duNJEbTfXpBs6CITsaZ88pQi.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/nH2KsyLFAj9hB0VZYVhpPkFeKPD.png"
   },
   {
     "id": "re-zero",
@@ -717,7 +749,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/6oMgY7vYeF0CJdyKMqM6ygLvdLt.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/7ZruEnSnHD6Jx5mF0hBt1E306Vt.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/7ZruEnSnHD6Jx5mF0hBt1E306Vt.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/5cfRiR2U7m3DuCTRRwB7LeJYte8.png"
   },
   {
     "id": "sword-art-online",
@@ -738,7 +771,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/p8KOAD8CQpjnvge8v2O357uBbPj.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/wJi7fRmHw0wRMldUY28sSzXpp4G.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/wJi7fRmHw0wRMldUY28sSzXpp4G.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/twrWwjBFKExNAsEs2BRgbMjU0qv.png"
   },
   {
     "id": "blue-exorcist",
@@ -761,7 +795,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/722YXK2bm7Ht8AWFRRE73MjfYsc.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/wJzHFl5mq6JFbD6equTleJuzlnk.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/wJzHFl5mq6JFbD6equTleJuzlnk.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/xwuurUmMt8RVmwlpdYW4g3IWRgN.png"
   },
   {
     "id": "overlord",
@@ -782,7 +817,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/aSjpVCanDAwCopdjIgWwrxOWnWf.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/q5WJxYTXNNJdEHxFCqd3S8pO4VA.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/q5WJxYTXNNJdEHxFCqd3S8pO4VA.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/2tHAFkKMvwbR22CCMsR5eAFYzP.png"
   },
   {
     "id": "the-rising-of-the-shield-hero",
@@ -804,7 +840,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/hm7AAWOMNxGzpGolgzNATgnyQbb.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/ygJ9BOiLwExwFdxQeZiiUA6TqME.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/ygJ9BOiLwExwFdxQeZiiUA6TqME.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/z70hnNCbSaI9cNuTGI3iOLQ37mn.png"
   },
   {
     "id": "assassination-classroom",
@@ -826,7 +863,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/qf0l0nQ2t06Es3cSXflqx6l6vsJ.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/dOCpqck500K9JmdEIOye6Ivmoip.jpg"
+    "banner": "https://image.tmdb.org/t/p/original/dOCpqck500K9JmdEIOye6Ivmoip.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/qbhofHzHg4zzxmgspIay0jXIJNx.png"
   },
   {
     "id": "steins-gate",
@@ -849,7 +887,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/96R4bV7dB8ramaWceNKsxvJgCUd.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/36Ech63X2KU8JUXIBAo167kIC2k.jpg"
+    "banner": "https://image.tmdb.org/t/p/original/36Ech63X2KU8JUXIBAo167kIC2k.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/7GEZnpbAgtPr7MeZ04i7HtiLvl3.png"
   },
   {
     "id": "psycho-pass",
@@ -871,7 +910,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/uWnP6qTcc4imPJ9ZHaXlPQlcYnB.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/4z8u57awz954GRuK7W86HlhyeeM.jpg"
+    "banner": "https://image.tmdb.org/t/p/original/4z8u57awz954GRuK7W86HlhyeeM.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/woao6m2nQ5XCDwr3kpx6ifoVZVD.png"
   },
   {
     "id": "hajime-no-ippo",
@@ -915,7 +955,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/xOHfmElQRMRTAD11uMHsRH7X6UH.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/zhtEYosjlYtNavbvImxcs36We4i.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/zhtEYosjlYtNavbvImxcs36We4i.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/4TzAt5RXgFLV2JIziQsM0VCBH94.png"
   },
   {
     "id": "naruto",
@@ -940,7 +981,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/ekkT8myO7RcmcR7odMAXOC3b5IZ.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/5F0HVEgkgP99fEWDjPyikGt9jQi.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/5F0HVEgkgP99fEWDjPyikGt9jQi.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/kaZ99sfclCKWnUgmW7AYrok03Am.png"
   },
   {
     "id": "evangelion",
@@ -962,7 +1004,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/y2ah9t0navXyIvoHg1uIbIHO3tt.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/2NNKYsWXoO9w8fMctWX7utqyh95.jpg"
+    "banner": "https://image.tmdb.org/t/p/original/2NNKYsWXoO9w8fMctWX7utqyh95.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/jNIXy1QNfYKzHCarH043bjOjBOD.png"
   },
   {
     "id": "mashle",
@@ -982,7 +1025,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/yORTvQOQTZzZ9JRIpRH4QaIaQBm.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/p1swd15DRtCnNj20U904dbXeVsi.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/p1swd15DRtCnNj20U904dbXeVsi.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/f1iybcTUUU0QnPwvFjJvChxss6b.png"
   },
   {
     "id": "solo-leveling",
@@ -1001,7 +1045,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/geCRueV3ElhRTr0xtJuEWJt6dJ1.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/xMNH87maNLt9n2bMDYeI6db5VFm.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/xMNH87maNLt9n2bMDYeI6db5VFm.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/soogvWTvbW2YVpZwUz0SgPBKiVa.png"
   },
   {
     "id": "les-carnets-de-l-apothicaire",
@@ -1022,7 +1067,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/e3ojpANrFnmJCyeBNTinYwyBCIN.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/6JpmIe9cJcbG6hecyN6ml8AG6RC.png"
   },
   {
     "id": "wind-breaker",
@@ -1041,7 +1087,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/3kTFL3PAeTyS8gGZAh0iYG6NNjt.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/czrAvoN103RYYX8lhkZPs2zgnkl.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/czrAvoN103RYYX8lhkZPs2zgnkl.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/z0ElfwMAOkQWvDw7miVBD3a3iOA.png"
   },
   {
     "id": "the-eminence-in-shadow",
@@ -1065,7 +1112,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/7JKYmtLydAwo9ZsEmAknZiO4U8g.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/htD5SJpPOvkmAowU80KrWnN59WO.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/htD5SJpPOvkmAowU80KrWnN59WO.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/7QOjpeoEvit56UEkTluVsYmO17z.png"
   },
   {
     "id": "tensei-shitara-slime-datta-ken",
@@ -1088,7 +1136,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/pzujcdPAoH361NObVrtbA7zACE7.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/eJOy7YWAHgOS3V477sdTsq4v9jp.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/eJOy7YWAHgOS3V477sdTsq4v9jp.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/nBd0dWeSmD08NsoBTkSLlHDZg4l.png"
   },
   {
     "id": "classroom-of-the-elite",
@@ -1107,7 +1156,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/yuHanbUUIv2UWRxxQFt9n8jtmOJ.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/d3yNn379emGP8xztqeOsB9oLNG2.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/d3yNn379emGP8xztqeOsB9oLNG2.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/498mpf7DuhKW1wVKQfXuclMy5GP.png"
   },
   {
     "id": "kaguya-sama-love-is-war",
@@ -1127,7 +1177,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/A6txuwvCMxm9bGX6RE95Wm7FreF.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/dJ8yrSokdTMnhKJw06MllSfCegb.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/dJ8yrSokdTMnhKJw06MllSfCegb.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/56munppXDVJXSBt1GcttOrKMKnH.png"
   },
   {
     "id": "soul-eater",
@@ -1149,7 +1200,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/qAHpIPbbnrso2ngfjHpVoKdwUQI.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/yOkNYWCOWLh3HFtUlo3QT1g5pHG.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/yOkNYWCOWLh3HFtUlo3QT1g5pHG.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/8f7thZKwETRrxAQwU7HbcYAqPNU.png"
   },
   {
     "id": "fool-night",
@@ -1182,7 +1234,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/w8LXR83apLBS8YodzovrgpbRkA8.png"
   },
   {
     "id": "another",
@@ -1203,7 +1256,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/h3YyESKtOy7Rrv7zymyF9kfpz7T.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/lL0rMeVqiOyVwmft6oPKQKbDYr6.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/lL0rMeVqiOyVwmft6oPKQKbDYr6.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/lSCoD6xdRJSjDkYVN51H1m6Jfqk.png"
   },
   {
     "id": "bakuman",
@@ -1222,7 +1276,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/fwch4T5aUDPuJ6zUzkub8prfhtI.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/ykRIm63qSZiYqWbZZzBMe9EFGYY.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/ykRIm63qSZiYqWbZZzBMe9EFGYY.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/iDTQh7qxWbtxciaHJ4D66HbduAI.png"
   },
   {
     "id": "beastars",
@@ -1244,7 +1299,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/zKEFedE4KEUWdfPvjVC9G1VyEoK.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/oU6akWOEEvdoaaK9Sdpzowmi2gR.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/oU6akWOEEvdoaaK9Sdpzowmi2gR.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/eFXtoEAIX8VFIdbhZ7sRCvIJgPS.png"
   },
   {
     "id": "blue-period",
@@ -1261,7 +1317,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/cyCMX96AoqT9igMbE0a6njreAEd.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/wNDzc5QsyWTvt9ZCpwNU4VJLymE.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/wNDzc5QsyWTvt9ZCpwNU4VJLymE.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/5S466RkIfyTigZGN1OGjANLJ7dc.png"
   },
   {
     "id": "food-wars",
@@ -1279,7 +1336,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/eAQHqcJXP0FBzXvQkIV5g5ZueZb.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/bx5aQGsWOYfvNhVGmuLD0ztGqX3.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/bx5aQGsWOYfvNhVGmuLD0ztGqX3.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/9Lh4zpeDHJD3ZW6SdARrqJuMqGo.png"
   },
   {
     "id": "time-shadows",
@@ -1301,7 +1359,8 @@
     "status": "Terminé",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/m9e7chRW8Q8Go1Dv00RCUHbMoNe.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/p2eZlGwd8OjkWpwD2hSoBiIlHBZ.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/p2eZlGwd8OjkWpwD2hSoBiIlHBZ.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/vFb7iWw6MUbLIAB4RMKDhsSlt8X.png"
   },
   {
     "id": "trapped-in-a-dating-sim-the-world-of-otome-games-is-tough-for-mobs",
@@ -1330,6 +1389,7 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/r8BjELAxhiddM0xc3tdj3ID8VMO.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/c0oFoz7PttzMLsQOQn54Lcu8V9d.jpg"
+    "banner": "https://image.tmdb.org/t/p/w1280/c0oFoz7PttzMLsQOQn54Lcu8V9d.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/hJ1HdeAZGlUfDa6ucBUpogNjbzV.png"
   }
 ]

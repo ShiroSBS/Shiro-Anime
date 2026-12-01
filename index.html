@@ -562,6 +562,12 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:28px 32p
   .hero-dots{bottom:22px}
   .stats-bar{margin-top:12px}
 }
+/* === Logos d'anime === */
+.card-logo{position:absolute;left:0;right:0;top:0;aspect-ratio:2/3;z-index:4;display:flex;align-items:flex-end;justify-content:flex-start;padding:12px;pointer-events:none;opacity:0;transform:translateY(6px);transition:opacity .3s ease,transform .3s ease}
+.card-logo img{max-width:72%;max-height:26%;width:auto;height:auto;object-fit:contain;filter:drop-shadow(0 2px 6px rgba(0,0,0,.85))}
+.anime-card:hover .card-logo,.anime-card:focus-visible .card-logo{opacity:1;transform:none}
+.title-logo{display:block;max-width:min(520px,80%);max-height:clamp(70px,13vw,150px);width:auto;height:auto;object-fit:contain;filter:drop-shadow(0 4px 18px rgba(0,0,0,.65))}
+@media (prefers-reduced-motion:reduce){.card-logo{transition:none;transform:none}}
 </style>
 </head>
 <body>
@@ -968,9 +974,16 @@ function imgErr(el){
 function posterImg(a,cls){
   return `<img class="${cls}" src="${thumbPoster(a.poster)}" data-orig="${a.poster}" alt="${a.title}" loading="lazy" decoding="async" onerror="imgErr(this)"/>`;
 }
+/* === Logos d'anime : logo au survol des posters + logo à la place du titre (repli sur le texte) === */
+function cardLogo(a){
+  return a && a.logo ? `<div class="card-logo"><img src="${a.logo}" alt="" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></div>` : '';
+}
+function titreLogoHTML(a,texte){
+  return a && a.logo ? `<img class="title-logo" src="${a.logo}" alt="${String(texte).replace(/"/g,'&quot;')}" onerror="this.replaceWith(document.createTextNode(this.alt))">` : texte;
+}
 function animeCardHTML(a){
   return `<div class="anime-card" tabindex="0" onclick="goToAnime('${a.id}')" onkeydown="if(event.key==='Enter')goToAnime('${a.id}')">
-    ${posterImg(a,'anime-card-poster')}
+    ${posterImg(a,'anime-card-poster')}${cardLogo(a)}
     <div class="anime-card-info">
       <div class="anime-card-title">${a.title}</div>
       <div class="anime-card-sub">${(a.year&&a.year!=='????')?a.year+' · ':''}⭐ ${parseFloat(a.rating)?a.rating:'—'}</div>
@@ -1034,7 +1047,7 @@ function onSearch(q){
     empty.style.display='none';
     results.innerHTML=matches.map(a=>`
       <div class="anime-card" onclick="goToAnime('${a.id}');closeSearch()">
-        ${posterImg(a,'anime-card-poster')}
+        ${posterImg(a,'anime-card-poster')}${cardLogo(a)}
         <div class="anime-card-info">
           <div class="anime-card-sub">⭐ ${a.rating} · ${a.year}</div>
         </div>
@@ -1420,7 +1433,7 @@ function renderHomeForAnime(){
       ${yearChip}
       ${statusChip}
     </div>
-    <h1 class="hero-title">${a.heroTitle}</h1>
+    <h1 class="hero-title">${titreLogoHTML(a,a.heroTitle)}</h1>
     <p class="hero-desc hero-desc-clamp">${a.description}</p>
     <div class="hero-genres">${a.genres.slice(0,4).map(g=>`<span class="genre-tag">${g}</span>`).join('')}</div>
     <div class="hero-actions">
@@ -1570,7 +1583,7 @@ function renderAnimePage(){
   const bi=document.getElementById('anime-banner-img');
   bi.src=heroSrc(a.banner); bi.onerror=()=>{ if(bi.src!==a.banner&&a.banner){bi.src=a.banner;} else {bi.src=a.bannerFallback;bi.onerror=null;} };
   document.getElementById('anime-poster-img').src=a.poster;
-  document.getElementById('anime-page-title').textContent=a.title;
+  {const t=document.getElementById('anime-page-title');if(a.logo)t.innerHTML=titreLogoHTML(a,a.title);else t.textContent=a.title;}
   document.getElementById('anime-page-synopsis').textContent=a.description;
   document.getElementById('anime-page-genres').innerHTML=a.genres.map(g=>`<span class="genre-tag">${g}</span>`).join('');
   document.getElementById('anime-page-stats').innerHTML=`
@@ -1601,7 +1614,7 @@ function renderCatalogue(){
   }
   document.getElementById('catalogue-grid').innerHTML=list.map(a=>`
     <div class="anime-card" onclick="goToAnime('${a.id}')">
-      ${posterImg(a,'anime-card-poster')}
+      ${posterImg(a,'anime-card-poster')}${cardLogo(a)}
       <div class="anime-card-info">
         <div class="anime-card-sub">⭐ ${a.rating} · ${a.year} · ${a.statusLabel}</div>
       </div>

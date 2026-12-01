@@ -1,0 +1,113 @@
+{
+  "id": "kotaro-en-solo",
+  "title": "Kotaro en solo",
+  "poster": "https://image.tmdb.org/t/p/w780/8v2CVrPNC1pO0osxbia4FopGtLe.jpg",
+  "banner": "https://image.tmdb.org/t/p/original/wZ7GS3eVx0I3EcpN8KNmM5vlHgS.jpg",
+  "bannerFallback": "https://image.tmdb.org/t/p/w780/8v2CVrPNC1pO0osxbia4FopGtLe.jpg",
+  "description": "Kotarou wa Hitorigurashi est une comédie qui se concentre sur un garçon de 4 ans nommé Kotarou Sat?u. Contrairement aux enfants de son âge, Kotarou n'a pas de parents et vit seul dans un appartement. Non seulement il semble gagner sa vie, mais il semble aussi plus organisé que ses étranges voisins.",
+  "genres": [
+    "Slice of Life",
+    "Drame",
+    "Comédie"
+  ],
+  "rating": "8.1",
+  "year": "2022",
+  "status": "termine",
+  "statusLabel": "Terminé",
+  "heroTitle": "Kotaro en solo",
+  "stats": [
+    {
+      "v": "1",
+      "l": "Saisons"
+    },
+    {
+      "v": "8.1",
+      "l": "Note"
+    },
+    {
+      "v": "2022",
+      "l": "Année"
+    },
+    {
+      "v": "24 min",
+      "l": "Durée / ép."
+    }
+  ],
+  "heroMeta": [
+    {
+      "icon": "⭐",
+      "text": "8.1"
+    },
+    {
+      "text": "🎬 1 Saisons · 10 Éps"
+    },
+    {
+      "text": "📅 2022"
+    },
+    {
+      "color": "#94a3b8",
+      "text": "● Terminé"
+    }
+  ],
+  "seasons": {
+    "1": {
+      "label": "Saison 1",
+      "title": "Saison 1",
+      "episodes": [
+        {
+          "n": 1,
+          "title": "Épisode 1",
+          "id": "lhlgiy01mcay"
+        },
+        {
+          "n": 2,
+          "title": "Épisode 2",
+          "id": "pamzsasnjp4c"
+        },
+        {
+          "n": 3,
+          "title": "Épisode 3",
+          "id": "lxt93rzb96g8"
+        },
+        {
+          "n": 4,
+          "title": "Épisode 4",
+          "id": "mmm9k4hn6tm4"
+        },
+        {
+          "n": 5,
+          "title": "Épisode 5",
+          "id": "mejpf9tzbsyw"
+        },
+        {
+          "n": 6,
+          "title": "Épisode 6",
+          "id": "zszwenghhy8e"
+        },
+        {
+          "n": 7,
+          "title": "Épisode 7",
+          "id": "g5pcoq7laqen"
+        },
+        {
+          "n": 8,
+          "title": "Épisode 8",
+          "id": "310gjqc9hswp"
+        },
+        {
+          "n": 9,
+          "title": "Épisode 9",
+          "id": "wun4j8mb5jsz"
+        },
+        {
+          "n": 10,
+          "title": "Épisode 10",
+          "id": "isiezl7siyun"
+        }
+      ]
+    }
+  },
+  "sourceUrl": "https://anime-sama.to/catalogue/kotaro-en-solo/",
+  "tmdbId": 134581,
+  "logo": "https://image.tmdb.org/t/p/w500/abDVECJTRahz05Z64jkhasNN1fm.png"
+}

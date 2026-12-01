@@ -1,0 +1,190 @@
+{
+  "id": "darling-in-the-franxx",
+  "title": "Darling in the Franxx",
+  "poster": "https://image.tmdb.org/t/p/w780/m6R8gI3brohD6izeVCXFmuGeV2m.jpg",
+  "banner": "https://image.tmdb.org/t/p/original/tKh3pc5MEjCIGV7hSJX76qi8aGA.jpg",
+  "bannerFallback": "https://image.tmdb.org/t/p/w780/m6R8gI3brohD6izeVCXFmuGeV2m.jpg",
+  "description": "L'histoire se déroule dans un univers où la Terre n'est plus qu'un immense désert balayé par les vents. Pour survivre, les humains ont bâti des écosystèmes mobiles et immenses, protégés par un dôme et baptisés \"Plantation\".\nMais ces structures, abritant également les villes, sont régulièrement menacées par les Kyôryû (Klaxosaur) des créatures extrêmement dangereuses attirées par les matières forées par les Plantations.\nLes FRANXX, unités mobiles contrôlées par deux pilotes, sont les seules armes efficaces contre les Kyôryû. Malheureusement, elles sont rares car les pilotes, toujours un homme et une femme, doivent être parfaitement synchronisés pour les contrôler.\nHiro, ou Code 016, a été entraîné pour devenir pilote au sein de la Plantation 13. Il n'a cependant jamais pu se coordonner avec sa partenaire et a perdu tout espoir. Jusqu'au jour où il croise Zero Two, une étrange jeune fille mi-humaine, mi-kyôryû avec laquelle il est capable de piloter. Le hic, c'est que d'après la rumeur, tous les partenaires de la jeune femme décèdent rapidement.",
+  "genres": [
+    "Action",
+    "Drame",
+    "Psychologique",
+    "Romance",
+    "Mechas",
+    "Science",
+    "fiction",
+    "Fantastique",
+    "Comédie",
+    "Ecchi"
+  ],
+  "rating": "6.9",
+  "year": "2018",
+  "status": "termine",
+  "statusLabel": "Terminé",
+  "heroTitle": "Darling in the Franxx",
+  "stats": [
+    {
+      "v": "1",
+      "l": "Saisons"
+    },
+    {
+      "v": "6.9",
+      "l": "Note"
+    },
+    {
+      "v": "2018",
+      "l": "Année"
+    },
+    {
+      "v": "24 min",
+      "l": "Durée / ép."
+    }
+  ],
+  "heroMeta": [
+    {
+      "icon": "⭐",
+      "text": "6.9"
+    },
+    {
+      "text": "🎬 1 Saisons · 24 Éps"
+    },
+    {
+      "text": "📅 2018"
+    },
+    {
+      "color": "#94a3b8",
+      "text": "● Terminé"
+    }
+  ],
+  "seasons": {
+    "1": {
+      "label": "Saison 1",
+      "title": "Saison 1",
+      "episodes": [
+        {
+          "n": 1,
+          "title": "Seule et solitaire",
+          "id": "bl9shsapz4ax"
+        },
+        {
+          "n": 2,
+          "title": "Être connectés",
+          "id": "o1cwu5ls4u41"
+        },
+        {
+          "n": 3,
+          "title": "Poupées de guerre",
+          "id": "kufutn4gpp6v"
+        },
+        {
+          "n": 4,
+          "title": "Rabat rabat",
+          "id": "wpmxnscj9a66"
+        },
+        {
+          "n": 5,
+          "title": "Tes épines, mon emblème",
+          "id": "ryzohd4fct88"
+        },
+        {
+          "n": 6,
+          "title": "Chéri dans le FranXX",
+          "id": "tq6rag8uridd"
+        },
+        {
+          "n": 7,
+          "title": "Trêve sous les étoiles filantes",
+          "id": "7qlljmrd1pef"
+        },
+        {
+          "n": 8,
+          "title": "Garçons × Filles",
+          "id": "k88w6sakvjkp"
+        },
+        {
+          "n": 9,
+          "title": "Bombe triangulaire",
+          "id": "d5u7p7yxfug9"
+        },
+        {
+          "n": 10,
+          "title": "La ville éternelle",
+          "id": "3qn7ll4eumj4"
+        },
+        {
+          "n": 11,
+          "title": "Changement de partenaire",
+          "id": "rp9ztzqwtrge"
+        },
+        {
+          "n": 12,
+          "title": "Le Jardin où tout a commencé",
+          "id": "mn28j2e65ef7"
+        },
+        {
+          "n": 13,
+          "title": "La Bête et le prince",
+          "id": "15ryidbn794a"
+        },
+        {
+          "n": 14,
+          "title": "Péché et déclaration",
+          "id": "4iubmz2cdocv"
+        },
+        {
+          "n": 15,
+          "title": "Pihis",
+          "id": "r5hlspudpe8d"
+        },
+        {
+          "n": 16,
+          "title": "Notre quotidien",
+          "id": "kpgioqskohra"
+        },
+        {
+          "n": 17,
+          "title": "Paradis",
+          "id": "xxf38z164cbj"
+        },
+        {
+          "n": 18,
+          "title": "Quand fleurissent les cerisiers",
+          "id": "r3fy970vulb7"
+        },
+        {
+          "n": 19,
+          "title": "Inhumanités",
+          "id": "hjjzmxutuv6b"
+        },
+        {
+          "n": 20,
+          "title": "Nouveau Monde",
+          "id": "8is708wulkne"
+        },
+        {
+          "n": 21,
+          "title": "Pour toi que j'aime",
+          "id": "4rz36xthzt49"
+        },
+        {
+          "n": 22,
+          "title": "La Tête dans les étoiles",
+          "id": "mmjb1o3vypad"
+        },
+        {
+          "n": 23,
+          "title": "Chéri dans le FranXX",
+          "id": "4c92ae94tops"
+        },
+        {
+          "n": 24,
+          "title": "Ne me lâche pas",
+          "id": "6x59ri515akm"
+        }
+      ]
+    }
+  },
+  "sourceUrl": "https://anime-sama.to/catalogue/darling-in-the-franxx/",
+  "tmdbId": 76121,
+  "logo": "https://image.tmdb.org/t/p/w500/f7f3HxjglduwLOpPNbEWfmGKgfK.png"
+}

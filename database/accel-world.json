@@ -1,0 +1,190 @@
+{
+  "id": "accel-world",
+  "title": "Accel World",
+  "poster": "https://image.tmdb.org/t/p/w780/b8BFs3xkH4mDwc6sYHaWLagcfN3.jpg",
+  "banner": "https://image.tmdb.org/t/p/original/clNR2BABiVEcaPRQbCT1y1bHz0R.jpg",
+  "bannerFallback": "https://image.tmdb.org/t/p/w780/b8BFs3xkH4mDwc6sYHaWLagcfN3.jpg",
+  "description": "L'histoire se passe au cours de l'année 2046, dans un monde où le virtuel est omniprésent, notamment grâce aux \"neuro-linkers\".\nLe personnage principal se nomme Haruyuki, ou plus simplement Haru pour ses proches, et est le souffre douleur des caïds de son lycée. Son seul plaisir est un jeu virtuel ressemblant au squash, dans lequel il excelle... jusqu'au jour où il est battu par une mystérieuse jeune fille. Cette dernière s'avère être Kuroyukihime, une des membres du Conseil des élèves.\nSi elle a battu son score, c'est pour lui demander de l'aide. Haru étant quelque peu hésitant, elle lui présente un curieux jeu, \"Brain Burst\", qui s'avère être bien plus qu'un simple jeu.\nEn effet, ceux qui possèdent ce logiciel sont capables de se transférer dans un monde virtuel où 1 seconde du monde réel correspond à 16 minutes et 40 secondes. Cela s'appelle \"accélérer\".\nMais pour conserver ce pouvoir, il faut combattre, et gagner des points. L'aventure de Haru dans ce nouveau monde ne fait que commencer.",
+  "genres": [
+    "Action",
+    "Romance",
+    "School Life",
+    "Combats",
+    "Isekai",
+    "Aventure",
+    "Drame",
+    "Science",
+    "fiction",
+    "Fantastique"
+  ],
+  "rating": "6.7",
+  "year": "2012",
+  "status": "termine",
+  "statusLabel": "Terminé",
+  "heroTitle": "Accel World",
+  "stats": [
+    {
+      "v": "1",
+      "l": "Saisons"
+    },
+    {
+      "v": "6.7",
+      "l": "Note"
+    },
+    {
+      "v": "2012",
+      "l": "Année"
+    },
+    {
+      "v": "24 min",
+      "l": "Durée / ép."
+    }
+  ],
+  "heroMeta": [
+    {
+      "icon": "⭐",
+      "text": "6.7"
+    },
+    {
+      "text": "🎬 1 Saisons · 24 Éps"
+    },
+    {
+      "text": "📅 2012"
+    },
+    {
+      "color": "#94a3b8",
+      "text": "● Terminé"
+    }
+  ],
+  "seasons": {
+    "1": {
+      "label": "Saison 1",
+      "title": "Saison 1",
+      "episodes": [
+        {
+          "n": 1,
+          "title": "Accéleration",
+          "id": "04wbnarg9tsr"
+        },
+        {
+          "n": 2,
+          "title": "Transformation",
+          "id": "49r5tfro691m"
+        },
+        {
+          "n": 3,
+          "title": "Enquête",
+          "id": "w0wx9ykfqhdi"
+        },
+        {
+          "n": 4,
+          "title": "Déclaration",
+          "id": "g8354f4qdkgr"
+        },
+        {
+          "n": 5,
+          "title": "Aviation",
+          "id": "juhuah5w3pba"
+        },
+        {
+          "n": 6,
+          "title": "Rétribution",
+          "id": "ljz86eqsiiie"
+        },
+        {
+          "n": 7,
+          "title": "Restauration",
+          "id": "bdaqi0vibjav"
+        },
+        {
+          "n": 8,
+          "title": "Tentation",
+          "id": "xkvw48sbk3cl"
+        },
+        {
+          "n": 9,
+          "title": "Escalade",
+          "id": "fdrepyw5jq98"
+        },
+        {
+          "n": 10,
+          "title": "Activation",
+          "id": "cbwzg18zja4l"
+        },
+        {
+          "n": 11,
+          "title": "Obligation",
+          "id": "pv55t7btqyja"
+        },
+        {
+          "n": 12,
+          "title": "Absolution",
+          "id": "9a4oypp3491f"
+        },
+        {
+          "n": 13,
+          "title": "Violation",
+          "id": "giorpnjnsx9z"
+        },
+        {
+          "n": 14,
+          "title": "Arrestation",
+          "id": "ztci846jovtn"
+        },
+        {
+          "n": 15,
+          "title": "Destruction",
+          "id": "2qojtmz5hx2g"
+        },
+        {
+          "n": 16,
+          "title": "Imagination",
+          "id": "tjxy4a6rag8m"
+        },
+        {
+          "n": 17,
+          "title": "Fragmentation",
+          "id": "2mze082235zn"
+        },
+        {
+          "n": 18,
+          "title": "Invitation",
+          "id": "blo3i1flk3wj"
+        },
+        {
+          "n": 19,
+          "title": "Révolution",
+          "id": "nqxc9nf8ts3l"
+        },
+        {
+          "n": 20,
+          "title": "Domination",
+          "id": "2i47ja034olg"
+        },
+        {
+          "n": 21,
+          "title": "Insurrection",
+          "id": "kj5qm5irpg0n"
+        },
+        {
+          "n": 22,
+          "title": "Détermination",
+          "id": "n46x6o37u82h"
+        },
+        {
+          "n": 23,
+          "title": "Consolidation",
+          "id": "y8bj2vk2nykt"
+        },
+        {
+          "n": 24,
+          "title": "Réincarnation",
+          "id": "pd2ntpvxz053"
+        }
+      ]
+    }
+  },
+  "sourceUrl": "https://anime-sama.to/catalogue/accel-world/",
+  "tmdbId": 43167,
+  "logo": "https://image.tmdb.org/t/p/w500/wsQCRIHeVQJlO0MgU2oA3z6hgQd.png"
+}

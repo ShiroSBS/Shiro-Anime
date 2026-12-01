@@ -1376,12 +1376,12 @@
       "Action",
       "Thriller"
     ],
-    "rating": "8,3",
-    "year": "2022",
-    "status": "Terminé",
-    "statusLabel": "Terminé",
+    "rating": "?",
+    "year": "????",
+    "status": "cours",
+    "statusLabel": "En cours",
     "poster": "https://image.tmdb.org/t/p/w780/m9e7chRW8Q8Go1Dv00RCUHbMoNe.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/p2eZlGwd8OjkWpwD2hSoBiIlHBZ.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/1czz0r7urqCPP0CZTAEkCk4TZY1.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/vFb7iWw6MUbLIAB4RMKDhsSlt8X.png"
   },
   {
@@ -1454,5 +1454,29 @@
     "poster": "https://image.tmdb.org/t/p/w780/A6mxBwvvv63JXZm3xXKv4SugE0L.jpg",
     "banner": "https://image.tmdb.org/t/p/w1280/sxBC3GJI1PZXpwb0xAYRxLL4nja.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/hLSAYKSbDqj4kkPNamBOTt5alD5.png"
+  },
+  {
+    "id": "accel-world",
+    "title": "Accel World",
+    "description": "L'histoire se passe au cours de l'année 2046, dans un monde où le virtuel est omniprésent, notamment grâce aux \"neuro-linkers\".\nLe personnage principal se nomme Haruyuki, ou plus simplement Haru pour ses proches, et est le souffre douleur des caïds de son lycée. Son seul plaisir est un jeu virtuel ressemblant au squash, dans lequel il excelle... jusqu'au jour où il est battu par une mystérieuse jeune fille. Cette dernière s'avère être Kuroyukihime, une des membres du Conseil des élèves.\nSi elle a battu son score, c'est pour lui demander de l'aide. Haru étant quelque peu hésitant, elle lui présente un curieux jeu, \"Brain Burst\", qui s'avère être bien plus qu'un simple jeu.\nEn effet, ceux qui possèdent ce logiciel sont capables de se transférer dans un monde virtuel où 1 seconde du monde réel correspond à 16 minutes et 40 secondes. Cela s'appelle \"accélérer\".\nMais pour conserver ce pouvoir, il faut combattre, et gagner des points. L'aventure de Haru dans ce nouveau monde ne fait que commencer.",
+    "genres": [
+      "Action",
+      "Romance",
+      "School Life",
+      "Combats",
+      "Isekai",
+      "Aventure",
+      "Drame",
+      "Science",
+      "fiction",
+      "Fantastique"
+    ],
+    "rating": "6.7",
+    "year": "2012",
+    "status": "termine",
+    "statusLabel": "Terminé",
+    "poster": "https://image.tmdb.org/t/p/w780/b8BFs3xkH4mDwc6sYHaWLagcfN3.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/clNR2BABiVEcaPRQbCT1y1bHz0R.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/wsQCRIHeVQJlO0MgU2oA3z6hgQd.png"
   }
 ]

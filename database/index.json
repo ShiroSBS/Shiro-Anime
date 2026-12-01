@@ -527,7 +527,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://i.imgur.com/6J5CrxK.jpeg",
-    "banner": "https://i.imgur.com/13ZQCzN.jpeg"
+    "banner": "https://i.imgur.com/13ZQCzN.jpeg",
+    "logo": "https://i.imgur.com/IoBogDb.png"
   },
   {
     "id": "spy-x-family",
@@ -951,7 +952,8 @@
     "status": "termine",
     "statusLabel": "Terminé",
     "poster": "https://i.imgur.com/oKRIt2a.jpeg",
-    "banner": "https://i.imgur.com/7QDc7Sz.jpeg"
+    "banner": "https://i.imgur.com/7QDc7Sz.jpeg",
+    "logo": "https://i.imgur.com/lyWycFY.png"
   },
   {
     "id": "inazuma-eleven",
@@ -1411,5 +1413,22 @@
     "poster": "https://image.tmdb.org/t/p/w780/r8BjELAxhiddM0xc3tdj3ID8VMO.jpg",
     "banner": "https://image.tmdb.org/t/p/w1280/c0oFoz7PttzMLsQOQn54Lcu8V9d.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/hJ1HdeAZGlUfDa6ucBUpogNjbzV.png"
+  },
+  {
+    "id": "kotaro-en-solo",
+    "title": "Kotaro en solo",
+    "description": "Kotarou wa Hitorigurashi est une comédie qui se concentre sur un garçon de 4 ans nommé Kotarou Sat?u. Contrairement aux enfants de son âge, Kotarou n'a pas de parents et vit seul dans un appartement. Non seulement il semble gagner sa vie, mais il semble aussi plus organisé que ses étranges voisins.",
+    "genres": [
+      "Slice of Life",
+      "Drame",
+      "Comédie"
+    ],
+    "rating": "8.1",
+    "year": "2022",
+    "status": "termine",
+    "statusLabel": "Terminé",
+    "poster": "https://image.tmdb.org/t/p/w780/8v2CVrPNC1pO0osxbia4FopGtLe.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/wZ7GS3eVx0I3EcpN8KNmM5vlHgS.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/abDVECJTRahz05Z64jkhasNN1fm.png"
   }
 ]

@@ -1502,5 +1502,29 @@
     "poster": "https://image.tmdb.org/t/p/w780/jXq8gVFNV5GO7AE3OkfZB2LNHAl.jpg",
     "banner": "https://image.tmdb.org/t/p/w1280/wBJhKrPaGWyq9SwjeJf5z8jrolN.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/l1FWEDtBoxHmBcIaXcKS5AEtHOj.png"
+  },
+  {
+    "id": "darling-in-the-franxx",
+    "title": "Darling in the Franxx",
+    "description": "L'histoire se déroule dans un univers où la Terre n'est plus qu'un immense désert balayé par les vents. Pour survivre, les humains ont bâti des écosystèmes mobiles et immenses, protégés par un dôme et baptisés \"Plantation\".\nMais ces structures, abritant également les villes, sont régulièrement menacées par les Kyôryû (Klaxosaur) des créatures extrêmement dangereuses attirées par les matières forées par les Plantations.\nLes FRANXX, unités mobiles contrôlées par deux pilotes, sont les seules armes efficaces contre les Kyôryû. Malheureusement, elles sont rares car les pilotes, toujours un homme et une femme, doivent être parfaitement synchronisés pour les contrôler.\nHiro, ou Code 016, a été entraîné pour devenir pilote au sein de la Plantation 13. Il n'a cependant jamais pu se coordonner avec sa partenaire et a perdu tout espoir. Jusqu'au jour où il croise Zero Two, une étrange jeune fille mi-humaine, mi-kyôryû avec laquelle il est capable de piloter. Le hic, c'est que d'après la rumeur, tous les partenaires de la jeune femme décèdent rapidement.",
+    "genres": [
+      "Action",
+      "Drame",
+      "Psychologique",
+      "Romance",
+      "Mechas",
+      "Science",
+      "fiction",
+      "Fantastique",
+      "Comédie",
+      "Ecchi"
+    ],
+    "rating": "6.9",
+    "year": "2018",
+    "status": "termine",
+    "statusLabel": "Terminé",
+    "poster": "https://image.tmdb.org/t/p/w780/m6R8gI3brohD6izeVCXFmuGeV2m.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/tKh3pc5MEjCIGV7hSJX76qi8aGA.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/f7f3HxjglduwLOpPNbEWfmGKgfK.png"
   }
 ]

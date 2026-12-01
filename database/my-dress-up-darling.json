@@ -1,0 +1,196 @@
+{
+  "id": "my-dress-up-darling",
+  "title": "My Dress-Up Darling",
+  "poster": "https://image.tmdb.org/t/p/w780/A6mxBwvvv63JXZm3xXKv4SugE0L.jpg",
+  "banner": "https://image.tmdb.org/t/p/original/sxBC3GJI1PZXpwb0xAYRxLL4nja.jpg",
+  "bannerFallback": "https://image.tmdb.org/t/p/w780/A6mxBwvvv63JXZm3xXKv4SugE0L.jpg",
+  "description": "Wakana Gojo est un lycéen solitaire. Son rêve est de devenir artisan et de fabriquer les poupées traditionnelles pour le Hina Matsuri. Mais comme cette passion n'est pas très virile, il la cache et ne se fait pas remarquer. Jusqu'au jour où Marine Kitagawa, la fille la plus populaire du lycée, le voit se servir d'une machine à coudre ! Contre toute attente elle lui demande de devenir son couturier pour réaliser... des tenues de cosplay !",
+  "genres": [
+    "Comédie",
+    "Ecchi",
+    "Romance",
+    "School Life",
+    "Slice of Life",
+    "Adolescence",
+    "Cosplay",
+    "Couture",
+    "Otaku",
+    "Drame"
+  ],
+  "rating": "8.0",
+  "year": "2022",
+  "status": "termine",
+  "statusLabel": "Terminé",
+  "heroTitle": "My Dress-Up Darling",
+  "stats": [
+    {
+      "v": "2",
+      "l": "Saisons"
+    },
+    {
+      "v": "8.0",
+      "l": "Note"
+    },
+    {
+      "v": "2022",
+      "l": "Année"
+    },
+    {
+      "v": "24 min",
+      "l": "Durée / ép."
+    }
+  ],
+  "heroMeta": [
+    {
+      "icon": "⭐",
+      "text": "8.0"
+    },
+    {
+      "text": "🎬 2 Saisons · 24 Éps"
+    },
+    {
+      "text": "📅 2022"
+    },
+    {
+      "color": "#94a3b8",
+      "text": "● Terminé"
+    }
+  ],
+  "seasons": {
+    "1": {
+      "label": "Saison 1",
+      "title": "Saison 1",
+      "episodes": [
+        {
+          "n": 1,
+          "title": "Un monde à l'opposée du mien",
+          "id": "9k520oa8jx5l"
+        },
+        {
+          "n": 2,
+          "title": "On s'y met tout de suite ?",
+          "id": "mm5qofsmks9o"
+        },
+        {
+          "n": 3,
+          "title": "On sort ensemble ?",
+          "id": "54a22hahl3sr"
+        },
+        {
+          "n": 4,
+          "title": "C'est à ta copine ?",
+          "id": "mqdk2rxnsuud"
+        },
+        {
+          "n": 5,
+          "title": "Parce que c'est le plus beau décolleté ?",
+          "id": "zqnpnrnqroo1"
+        },
+        {
+          "n": 6,
+          "title": "Quoi ?!",
+          "id": "mu5zpi8tiwjm"
+        },
+        {
+          "n": 7,
+          "title": "Rencard à la maison avec celui que j'aime.",
+          "id": "2880jlm6zo71"
+        },
+        {
+          "n": 8,
+          "title": "Je te recommande le contre-jour.",
+          "id": "ok2ae33rvev9"
+        },
+        {
+          "n": 9,
+          "title": "Ta photo m'a fait beaucoup d'effet",
+          "id": "qsi2q8vkycon"
+        },
+        {
+          "n": 10,
+          "title": "Chacun a son lot de soucis.",
+          "id": "5f4s2262vjuh"
+        },
+        {
+          "n": 11,
+          "title": "Je suis actuellement dans un love hotel !!",
+          "id": "e7nac9z1y2ky"
+        },
+        {
+          "n": 12,
+          "title": "Mon déguisement chéri",
+          "id": "u071vd4a20v4"
+        }
+      ]
+    },
+    "2": {
+      "label": "Saison 2",
+      "title": "Saison 2",
+      "episodes": [
+        {
+          "n": 1,
+          "title": "Wakana Gojo, 15 Years Old, Teenager",
+          "id": "0vhjkjfu6v40"
+        },
+        {
+          "n": 2,
+          "title": "You Can Equip Boobs",
+          "id": "oll1u5gydyji"
+        },
+        {
+          "n": 3,
+          "title": "I Wuuuuv Slice-of-Life Scenes! ♡♡♡",
+          "id": "cml63ri1xgoj"
+        },
+        {
+          "n": 4,
+          "title": "Has All My Measurements Memorized",
+          "id": "vs7lr31hfewo"
+        },
+        {
+          "n": 5,
+          "title": "800 Million",
+          "id": "zoxnitd29s8c"
+        },
+        {
+          "n": 6,
+          "title": "I'll Make It Happen, No Matter What With These Two Hands",
+          "id": "48yet4t90v1s"
+        },
+        {
+          "n": 7,
+          "title": "Capture Those Delicious Memories!",
+          "id": "ls73bvimcv1p"
+        },
+        {
+          "n": 8,
+          "title": "The Only Way I Can Think of to Express That Gratitude Is With Money",
+          "id": "83fnyshra09y"
+        },
+        {
+          "n": 9,
+          "title": "Because I Don't Intend to Sleep Tonight",
+          "id": "f9qllzy4zcjb"
+        },
+        {
+          "n": 10,
+          "title": "So We're Gonna Do It All Right Now?!",
+          "id": "sgtv2dz3a3uf"
+        },
+        {
+          "n": 11,
+          "title": "I Didn't Think Anything Good Would Ever Happen to Me",
+          "id": "xv2s4uhtpzff"
+        },
+        {
+          "n": 12,
+          "title": "Dear My Dress-Up Darling",
+          "id": "fetsn1qe9qwz"
+        }
+      ]
+    }
+  },
+  "sourceUrl": "https://anime-sama.to/catalogue/my-dress-up-darling/",
+  "tmdbId": 123249,
+  "logo": "https://image.tmdb.org/t/p/w500/hLSAYKSbDqj4kkPNamBOTt5alD5.png"
+}

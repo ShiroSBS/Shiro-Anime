@@ -41,7 +41,9 @@
       "Fiction",
       "Fantastique"
     ],
-    "logo": "https://image.tmdb.org/t/p/w500/qopvxH4C4YIoeJWss0EVLv13rgW.png"
+    "logo": "https://image.tmdb.org/t/p/w500/qopvxH4C4YIoeJWss0EVLv13rgW.png",
+    "description": "L'histoire de Naruto Shippuden se déroule deux ans et demie après le départ de Naruto à Konoha. On y retrouve tous les personnages plus mûrs et plus âgés.\n\nL'intrigue tourne autour des aventures de Naruto et Sakura à la recherche de Sasuke, parti de Konoha pour acquérir de nouveaux pouvoirs, mais on y découvre aussi les objectifs de l'Akatsuki.",
+    "banner": "https://image.tmdb.org/t/p/original/pFZEnxvgbzsBJyeo9oOJFvGGJo9.jpg"
   },
   {
     "id": "boruto",
@@ -60,7 +62,9 @@
       "Surnaturel",
       "Kaï"
     ],
-    "logo": "https://image.tmdb.org/t/p/w500/fLc6pr3c5XAZjOjUA7JjlE7e4OC.png"
+    "logo": "https://image.tmdb.org/t/p/w500/fLc6pr3c5XAZjOjUA7JjlE7e4OC.png",
+    "description": "Depuis que son père occupe la plus haute fonction du village de Konoha, Boruto Uzumaki, le fils de Nanadaime Hokage et Hinata Hyuga, vit dans l'ombre de son père. Cherchant toujours à attirer l'attention de ce dernier, Boruto a pris la ferme résolution de surpasser son paternel. Mais la vie que mènent les ninjas de haute-volée est rythmée par les missions complexes et les entraînements rigoureux, notre jeune héros va d'ailleurs, apprendre à ses dépens que devenir le meilleur ninja, n'est point une tâche aisée. En compagnie de Sarada, l'enfant de Sasuke Uchiha et Sakura Haruno, Boruto va dès lors découvrir le monde des shinobis, ainsi que ses fondements...",
+    "banner": "https://image.tmdb.org/t/p/original/4O5xDFV1QucFo2IqMNB0c61liil.jpg"
   },
   {
     "id": "bleach",
@@ -80,7 +84,9 @@
       "Science",
       "Fiction"
     ],
-    "logo": "https://image.tmdb.org/t/p/w500/jEImh4O7mcYuwuAeryGZo3G6hg6.png"
+    "logo": "https://image.tmdb.org/t/p/w500/jEImh4O7mcYuwuAeryGZo3G6hg6.png",
+    "description": "Kurosaki Ichigo, un étudiant de quinze ans aux cheveux orange qui aime la bagarre (comme son père) a la particularité de voir les fantômes ainsi que de pouvoir les toucher. Cela l'amène à rencontrer Kuchiki Rukia, un Shinigami (dieu de la mort) qui combats un Hollow. Le déroulement du combats amène Kuchiki à donner ses pouvoirs à Ichigo qui deviens alors lui même un Shinigami. C'est maintenant à son tour de protéger la ville des Hollows.",
+    "banner": "https://image.tmdb.org/t/p/original/o0NsbcIvsllg6CJX0FBFY8wWbsn.jpg"
   },
   {
     "id": "hunter-x-hunter",
@@ -105,7 +111,9 @@
       "Fiction",
       "Fantastique"
     ],
-    "logo": "https://image.tmdb.org/t/p/w500/jTzF5T8Ob6oZRinUCnhbLqrxFsM.png"
+    "logo": "https://image.tmdb.org/t/p/w500/jTzF5T8Ob6oZRinUCnhbLqrxFsM.png",
+    "description": "Le jeune Gon vit sur une petite île avec sa tante. Abandonné par son père qui est un Hunter, à la fois un aventurier et un chasseur de primes, Gon décide à l'âge de 12 ans de partir pour devenir un Hunter.\nCela ne sera pas chose aisée, il devra passer une suite de tests et examens en compagnie de milliers d'autres prétendants au titre de Hunter.\nIl sera aidé par de nouvelles connaissances qui aspirent au même but que lui, telles que Kurapika, Leorio et Killua.",
+    "banner": "https://image.tmdb.org/t/p/original/zVBhxtr2QLzEk1INNbiRRZED5fz.jpg"
   },
   {
     "id": "death-note",
@@ -164,7 +172,9 @@
       "Action",
       "Aventure"
     ],
-    "logo": "https://image.tmdb.org/t/p/w500/eHMfVTIwen9anB4HuvQlFRGZFms.png"
+    "logo": "https://image.tmdb.org/t/p/w500/eHMfVTIwen9anB4HuvQlFRGZFms.png",
+    "description": "Il y a 107 ans, les Titans ont presque exterminé la race humaine.\nCes Titans mesurent principalement une dizaine de mètres et ils se nourrissent d'humains.\nLes humains ayant survécus à cette extermination ont construit une cité fortifiée avec des murs d'enceinte de 50 mètres de haut pour pouvoir se protéger des Titans.\nPendant 100 ans les humains ont connu la paix.\nEren est un jeune garçon qui rêve de sortir de la ville pour explorer le monde extérieur.\nIl mène une vie paisible avec ses parents et sa sœur Mikasa dans le district de Shiganshina.\nMais un jour de l'année 845, un Titan de plus de 60 mètres de haut apparaît. Il démolit une partie du mur du district de Shiganshina et provoque une invasion de Titans.\nEren verra sa mère se faire dévorer sous ses yeux sans rien pouvoir faire. Il décidera après ces événements traumatisants de s'engager dans les forces militaires de la ville avec pour but d'exterminer tous les Titans qui existent.",
+    "banner": "https://image.tmdb.org/t/p/original/5rITFkmOr19TfgT7UcMQ95XsIOi.jpg"
   },
   {
     "id": "vinland-saga",
@@ -186,7 +196,9 @@
       "Vengeance",
       "Viking"
     ],
-    "logo": "https://image.tmdb.org/t/p/w500/3gRatXdgLfzYU9q9WRwuQaIvpGQ.png"
+    "logo": "https://image.tmdb.org/t/p/w500/3gRatXdgLfzYU9q9WRwuQaIvpGQ.png",
+    "description": "Vinland Saga nous raconte l'histoire d'un jeune Viking, Thorfinn. Ce dernier fait partie de l'équipage d'un chef de guerre du nom d'Askeladd.\nEnchainant les combats et les missions dangereuses, Thorfinn s'endurcit et gagne en maturité. Il a un objectif : la vengeance !",
+    "banner": "https://image.tmdb.org/t/p/original/rL3gpiDrdClh3PYqWhozu7WovPg.jpg"
   },
   {
     "id": "dragon-ball-z",
@@ -216,7 +228,9 @@
       "Kaï",
       "Fantastique"
     ],
-    "logo": "https://image.tmdb.org/t/p/w500/yMoktMFgvqnsQ1Pii9xwturAHx4.png"
+    "logo": "https://image.tmdb.org/t/p/w500/yMoktMFgvqnsQ1Pii9xwturAHx4.png",
+    "description": "Dragon Ball Z reprend cinq ans après le mariage de Son Goku. Radditz, un mystérieux guerrier de l'espace, arrive sur Terre pour retrouver Goku, qui apprend alors qu'il vient d'une planète de guerriers dont il ne reste plus que quatre survivants. La trame de l'histoire repose sur une succession d'adversaires à combattre, de plus en plus forts, mais il y a aussi fréquemment un contexte de quête ou de voyage qui donne un intérêt autre que les simples duels.",
+    "banner": "https://image.tmdb.org/t/p/original/s9xZojg7pNDv26hzvi0Lgt5esWC.jpg"
   },
   {
     "id": "code-geass",
@@ -282,7 +296,9 @@
       "Fiction",
       "Fantastique"
     ],
-    "logo": "https://image.tmdb.org/t/p/w500/ztteKox6S97uwEuEF2lsaFxaJmg.png"
+    "logo": "https://image.tmdb.org/t/p/w500/ztteKox6S97uwEuEF2lsaFxaJmg.png",
+    "description": "Dans un futur proche suite à une mutation génétique, 80% de la population mondiale possède des super pouvoirs appelés \"Alters\". Les super-héros protègent la population mondiale face aux super-vilains qui utilisent leur Alter à des fins maléfiques. Le plus célèbre des super-héro se nomme All Might. Izuku Midoriya en est fan, et rêve d'intégrer la filière super-héroïque du lycée Yuei pour suivre les traces de son idole ainsi devenir le plus grand des super-héros.\nMalheureusement, Izuku ne possède pas de pouvoir.",
+    "banner": "https://i.imgur.com/nSL39ad.jpeg"
   },
   {
     "id": "jojo-s-bizarre-adventure",
@@ -350,7 +366,9 @@
       "Fiction",
       "Fantastique"
     ],
-    "logo": "https://image.tmdb.org/t/p/w500/90pMH74Gm4o7IAXSpQtWp5J7jjq.png"
+    "logo": "https://image.tmdb.org/t/p/w500/90pMH74Gm4o7IAXSpQtWp5J7jjq.png",
+    "description": "Lucy est une jeune magicienne qui désire par dessus tout entrer dans une guilde magique.\nElle décide de se rendre à Harujion afin d'obtenir des infos sur les guildes, particulièrement la guilde Fairy Tail.\n\nLors de ses recherches, elle rencontre le mystérieux Salamander, membre de la célèbre guilde Fairy Tail.\nMalheureusement ce dernier n'est qu'un charlatan qui utilise des enchantements pour envoûter des femmes et ainsi les revendre au marché d'esclaves !\n\nAlors que Lucy se trouve sous l'envoûtement de Salamander, un garçon mystérieux du nom de Natsu accompagné d'un chat bleu pouvant parler appelé Happy, la percute et rompt le sortilège de Salamander. Pour remercier Natsu et Happy, elle décide de les inviter au restaurant. Plus tard, Salamander lui fait une proposition : si elle vient à la fête sur le bateau, qu'il organise, il la fera entrer chez Fairy Tail. Lucy accepte et s'y rend. A la fête, elle se rend compte que Salamander n'est qu'un escroc et qu'il ne fait même pas partie de Fairy Tail. Elle veut fuir mais, alors qu'elle est sur le point de se faire kidnapper, Natsu et Happy arrivent et la sauvent. C'est alors qu'elle découvre qu'ils sont des mages et qu'ils font partie de Fairy Tail.\n\nC'est le début des aventures de Natsu et Lucy au sein du monde magique de Fairy Tail !",
+    "banner": "https://image.tmdb.org/t/p/original/lT8CUfNOkBQW9oPda2T5UPzVquM.jpg"
   },
   {
     "id": "jujutsu-kaisen",
@@ -393,7 +411,9 @@
       "Fantastique",
       "Shônen"
     ],
-    "logo": "https://image.tmdb.org/t/p/w500/9F7daAmibx8ZHTE17CdM5FAwiHE.png"
+    "logo": "https://image.tmdb.org/t/p/w500/9F7daAmibx8ZHTE17CdM5FAwiHE.png",
+    "description": "Il fut un temps où Gold Roger était le plus grand de tous les pirates, le \"Roi des Pirates\" était son surnom. A sa mort, son trésor d'une valeur inestimable connu sous le nom de \"One Piece\" fut caché quelque part sur \"Grand Line\". De nombreux pirates sont partis à la recherche de ce trésor mais tous sont morts avant même de l'atteindre. Monkey D. Luffy rêve de retrouver ce trésor légendaire et de devenir le nouveau \"Roi des Pirates\". Après avoir mangé un fruit du démon, il possède un pouvoir lui permettant de réaliser son rêve. Il lui faut maintenant trouver un équipage pour partir à l'aventure !",
+    "banner": "https://image.tmdb.org/t/p/original/h9GuqeOiiGVy5TYcuU0e9SgK1Kw.jpg"
   },
   {
     "id": "blue-lock",

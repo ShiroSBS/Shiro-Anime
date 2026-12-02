@@ -23,8 +23,8 @@
   ],
   "rating": "8.1",
   "year": "2016",
-  "status": "termine",
-  "statusLabel": "Terminé",
+  "status": "attente",
+  "statusLabel": "En attente",
   "heroTitle": "Re:Zero",
   "stats": [
     {
@@ -56,8 +56,8 @@
       "text": "📅 2016"
     },
     {
-      "color": "#94a3b8",
-      "text": "● Terminé"
+      "color": "#fbbf24",
+      "text": "● En attente"
     }
   ],
   "seasons": {

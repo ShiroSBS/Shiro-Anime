@@ -13,8 +13,8 @@
   ],
   "rating": "7.4",
   "year": "2012",
-  "status": "termine",
-  "statusLabel": "Terminé",
+  "status": "cours",
+  "statusLabel": "En cours",
   "heroTitle": "Kingdom",
   "stats": [
     {
@@ -46,8 +46,8 @@
       "text": "📅 2012"
     },
     {
-      "color": "#94a3b8",
-      "text": "● Terminé"
+      "color": "#4ade80",
+      "text": "● En cours"
     }
   ],
   "seasons": {

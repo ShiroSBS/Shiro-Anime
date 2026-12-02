@@ -15,8 +15,8 @@
   ],
   "rating": "7.6",
   "year": "2017",
-  "status": "termine",
-  "statusLabel": "Terminé",
+  "status": "attente",
+  "statusLabel": "En attente",
   "heroTitle": "Classroom of the Elite",
   "stats": [
     {
@@ -48,8 +48,8 @@
       "text": "📅 2017"
     },
     {
-      "color": "#94a3b8",
-      "text": "● Terminé"
+      "color": "#fbbf24",
+      "text": "● En attente"
     }
   ],
   "seasons": {

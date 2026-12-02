@@ -25,8 +25,8 @@
   ],
   "rating": "7.1",
   "year": "2022",
-  "status": "termine",
-  "statusLabel": "Terminé",
+  "status": "attente",
+  "statusLabel": "En attente",
   "heroTitle": "Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs",
   "stats": [
     {
@@ -58,8 +58,8 @@
       "text": "📅 2022"
     },
     {
-      "color": "#94a3b8",
-      "text": "● Terminé"
+      "color": "#fbbf24",
+      "text": "● En attente"
     }
   ],
   "seasons": {

@@ -16,8 +16,8 @@
   ],
   "rating": "7.0",
   "year": "2017",
-  "status": "termine",
-  "statusLabel": "Terminé",
+  "status": "cours",
+  "statusLabel": "En cours",
   "heroTitle": "Boruto",
   "stats": [
     {
@@ -49,8 +49,8 @@
       "text": "📅 2017"
     },
     {
-      "color": "#94a3b8",
-      "text": "● Terminé"
+      "color": "#4ade80",
+      "text": "● En cours"
     }
   ],
   "seasons": {

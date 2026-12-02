@@ -19,8 +19,8 @@
   ],
   "rating": "7.2",
   "year": "2011",
-  "status": "termine",
-  "statusLabel": "Terminé",
+  "status": "attente",
+  "statusLabel": "En attente",
   "heroTitle": "Blue Exorcist",
   "stats": [
     {
@@ -52,8 +52,8 @@
       "text": "📅 2011"
     },
     {
-      "color": "#94a3b8",
-      "text": "● Terminé"
+      "color": "#fbbf24",
+      "text": "● En attente"
     }
   ],
   "seasons": {

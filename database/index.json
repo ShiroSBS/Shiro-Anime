@@ -455,8 +455,8 @@
     ],
     "rating": "8.3",
     "year": "2022",
-    "status": "cours",
-    "statusLabel": "En cours",
+    "status": "termine",
+    "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/npdB6eFzizki0WaZ1OvKcJrWe97.jpg",
     "banner": "https://image.tmdb.org/t/p/original/5DUMPBSnHOZsbBv81GFXZXvDpo6.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/8X3AdUA5q3owusAXOiCOn3FwXUa.png"
@@ -654,10 +654,10 @@
     ],
     "rating": "7.4",
     "year": "2012",
-    "status": "cours",
-    "statusLabel": "En cours",
+    "status": "termine",
+    "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/sQ6nRFLRLFrpJu3fDs9D5EzlKh2.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/5CGM0vQpq0QBcslUXqoo0unlGPZ.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/5CGM0vQpq0QBcslUXqoo0unlGPZ.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/gnh6Z86afmvVGbPRoUOPpb2gknG.png"
   },
   {
@@ -928,8 +928,8 @@
     ],
     "rating": "8.1",
     "year": "2012",
-    "status": "attente",
-    "statusLabel": "En attente",
+    "status": "termine",
+    "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/uWnP6qTcc4imPJ9ZHaXlPQlcYnB.jpg",
     "banner": "https://image.tmdb.org/t/p/original/4z8u57awz954GRuK7W86HlhyeeM.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/woao6m2nQ5XCDwr3kpx6ifoVZVD.png"
@@ -1251,12 +1251,12 @@
       "Technologies",
       "Univers alternatif"
     ],
-    "rating": "7.7",
+    "rating": "8.0",
     "year": "2026",
-    "status": "attente",
-    "statusLabel": "En attente",
+    "status": "termine",
+    "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/96RmpRz1m7YKJoopZNXRGuAEqyE.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/w8LXR83apLBS8YodzovrgpbRkA8.png"
   },
   {
@@ -1336,10 +1336,10 @@
     ],
     "rating": "7.7",
     "year": "2021",
-    "status": "attente",
-    "statusLabel": "En attente",
+    "status": "termine",
+    "statusLabel": "Terminé",
     "poster": "https://image.tmdb.org/t/p/w780/cyCMX96AoqT9igMbE0a6njreAEd.jpg",
-    "banner": "https://image.tmdb.org/t/p/w1280/wNDzc5QsyWTvt9ZCpwNU4VJLymE.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/kAGKVtmsnkoTKdmp0iVCyHMrOZ9.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/5S466RkIfyTigZGN1OGjANLJ7dc.png"
   },
   {
@@ -1551,5 +1551,49 @@
     "poster": "https://image.tmdb.org/t/p/w780/9TGNcvMm91QXmnnCCYYqnYK0bK7.jpg",
     "banner": "https://image.tmdb.org/t/p/w1280/2vIjTPITEoHeetz1jU4UxyHL9tg.jpg",
     "logo": "https://image.tmdb.org/t/p/w500/dTz8V2Pwt8bzPtvDKO4DEZcQbQB.png"
+  },
+  {
+    "id": "black-clover",
+    "title": "Black Clover",
+    "description": "Asta et Yuno sont deux adolescents de 15 ans qui ont grandi ensemble dans un petit village du royaume de Clover. Leur but ultime à tous les deux est de devenir le prochain empereur-mage !\nÉtrangement, dans ce royaume, Asta est le seul qui soit incapable de produire la moindre étincelle magique. Loin d'être découragé, il participe tout de même avec son ami (et rival) Yuno à la cérémonie annuelle de remise des grimoires qui rassemble les jeunes de 15 ans dans tout le royaume de Clover. Lors de cette cérémonie, Yuno recevra un grimoire légendaire. Ce qui n'est pas le cas d'Asta car malheureusement pour lui, aucun grimoire ne lui sera attribué ce jour là. Mais Asta ne se laissera pas abattre, peut importe les efforts qu'il aura à fournir, il compte bien rivaliser avec Yuno pour aller au bout de son rêve....",
+    "genres": [
+      "Action",
+      "Comédie",
+      "Fantasy",
+      "Shônen",
+      "Kaï",
+      "Aventure",
+      "Science",
+      "fiction",
+      "Fantastique",
+      "Drame"
+    ],
+    "rating": "7.9",
+    "year": "2017",
+    "status": "termine",
+    "statusLabel": "Terminé",
+    "poster": "https://image.tmdb.org/t/p/w780/kaMisKeOoTBPxPkbC3OW7Wgt6ON.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/j9ZZ7WV5pwLLXbbebyGdMUxbqrc.png"
+  },
+  {
+    "id": "horimiya",
+    "title": "Horimiya",
+    "description": "Bien qu'admirée à l'école pour sa gentillesse et ses prouesses académiques, Kyôko Hori est cependant différente chez elle. Avec ses parents souvent absents pour travailler, Hori doit s'occuper de son jeune frère et faire le ménage, l'empêchant ainsi de se socialiser en dehors de l'école.\nIzumi Miyamura, un camarade de classe d'Hori, est considéré comme un otaku maussade avec ses grandes lunettes, ses longs cheveux et sa nature timide et calme. Cependant, il est en réalité une personne gentille et serviable possédant neuf piercings cachés derrière ses longs cheveux et un tatouage le long du dos et de l'épaule gauche.\nUn jour, Hori et Miyamura se croisent en dehors de l'école par pur hasard. Comment ces deux personnes vont réagir en découvrant la face cachée de l'autre ?",
+    "genres": [
+      "Comédie",
+      "Romance",
+      "School Life",
+      "Shônen",
+      "Drame",
+      "Slice of Life"
+    ],
+    "rating": "8.1",
+    "year": "2021",
+    "status": "termine",
+    "statusLabel": "Terminé",
+    "poster": "https://image.tmdb.org/t/p/w780/iSOKGl5KIeOCAtigUDCfFZe2cOi.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/ldUbhEbyI28M6PiAkL0hZ2o8bOT.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/7x0ezrWgpaFZHV5PbMvxQnQzmyq.png"
   }
 ]

@@ -22,7 +22,7 @@
   "heroTitle": "Dr Stone",
   "stats": [
     {
-      "v": "4",
+      "v": "5",
       "l": "Saisons"
     },
     {
@@ -44,7 +44,7 @@
       "text": "8.1"
     },
     {
-      "text": "🎬 4 Saisons · 94 Éps"
+      "text": "🎬 5 Saisons · 107 Éps"
     },
     {
       "text": "📅 2019"
@@ -546,6 +546,77 @@
           "n": 37,
           "title": "Ceux qui rendent l'avenir excitant",
           "id": "l0sx3xn58w7o"
+        }
+      ]
+    },
+    "5": {
+      "label": "Saison 5",
+      "title": "Saison 4 Partie 3",
+      "episodes": [
+        {
+          "n": 1,
+          "title": "Épisode 1",
+          "id": "mw5lwvtja2xp"
+        },
+        {
+          "n": 2,
+          "title": "Épisode 2",
+          "id": "wu1h204jz97m"
+        },
+        {
+          "n": 3,
+          "title": "Épisode 3",
+          "id": "0a7ka18ej8tt"
+        },
+        {
+          "n": 4,
+          "title": "Épisode 4",
+          "id": "dukq6r1evn2a"
+        },
+        {
+          "n": 5,
+          "title": "Épisode 5",
+          "id": "m09zs6bm2r30"
+        },
+        {
+          "n": 6,
+          "title": "Épisode 6",
+          "id": "49jlaspf900w"
+        },
+        {
+          "n": 7,
+          "title": "Épisode 7",
+          "id": "ym10cziohfh6"
+        },
+        {
+          "n": 8,
+          "title": "Épisode 8",
+          "id": "zqbpcert633n"
+        },
+        {
+          "n": 9,
+          "title": "Épisode 9",
+          "id": "alr6fcc71elh"
+        },
+        {
+          "n": 10,
+          "title": "Épisode 10",
+          "id": "o68ionrbrsy4"
+        },
+        {
+          "n": 11,
+          "title": "Épisode 11",
+          "id": "gacvqhzlsier"
+        },
+        {
+          "n": 12,
+          "title": "Épisode 12",
+          "id": "f85xmhg6nbpc"
+        },
+        {
+          "n": 13,
+          "title": "Épisode 13",
+          "id": "idkblkmea6wm"
         }
       ]
     }

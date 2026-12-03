@@ -18,8 +18,8 @@
   ],
   "rating": "8.1",
   "year": "2012",
-  "status": "attente",
-  "statusLabel": "En attente",
+  "status": "termine",
+  "statusLabel": "Terminé",
   "heroTitle": "Psycho Pass",
   "stats": [
     {
@@ -51,8 +51,8 @@
       "text": "📅 2012"
     },
     {
-      "color": "#fbbf24",
-      "text": "● En attente"
+      "color": "#94a3b8",
+      "text": "● Terminé"
     }
   ],
   "seasons": {

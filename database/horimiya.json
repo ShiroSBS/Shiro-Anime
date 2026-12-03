@@ -1,0 +1,202 @@
+{
+  "id": "horimiya",
+  "title": "Horimiya",
+  "poster": "https://image.tmdb.org/t/p/w780/iSOKGl5KIeOCAtigUDCfFZe2cOi.jpg",
+  "banner": "https://image.tmdb.org/t/p/original/mnYHk3HX6fxNV5tHFzwCOkkAi5m.jpg",
+  "bannerFallback": "https://image.tmdb.org/t/p/w780/iSOKGl5KIeOCAtigUDCfFZe2cOi.jpg",
+  "description": "Bien qu'admirée à l'école pour sa gentillesse et ses prouesses académiques, Kyôko Hori est cependant différente chez elle. Avec ses parents souvent absents pour travailler, Hori doit s'occuper de son jeune frère et faire le ménage, l'empêchant ainsi de se socialiser en dehors de l'école.\nIzumi Miyamura, un camarade de classe d'Hori, est considéré comme un otaku maussade avec ses grandes lunettes, ses longs cheveux et sa nature timide et calme. Cependant, il est en réalité une personne gentille et serviable possédant neuf piercings cachés derrière ses longs cheveux et un tatouage le long du dos et de l'épaule gauche.\nUn jour, Hori et Miyamura se croisent en dehors de l'école par pur hasard. Comment ces deux personnes vont réagir en découvrant la face cachée de l'autre ?",
+  "genres": [
+    "Comédie",
+    "Romance",
+    "School Life",
+    "Shônen",
+    "Drame",
+    "Slice of Life"
+  ],
+  "rating": "8.1",
+  "year": "2021",
+  "status": "termine",
+  "statusLabel": "Terminé",
+  "heroTitle": "Horimiya",
+  "stats": [
+    {
+      "v": "2",
+      "l": "Saisons"
+    },
+    {
+      "v": "8.1",
+      "l": "Note"
+    },
+    {
+      "v": "2021",
+      "l": "Année"
+    },
+    {
+      "v": "24 min",
+      "l": "Durée / ép."
+    }
+  ],
+  "heroMeta": [
+    {
+      "icon": "⭐",
+      "text": "8.1"
+    },
+    {
+      "text": "🎬 2 Saisons · 26 Éps"
+    },
+    {
+      "text": "📅 2021"
+    },
+    {
+      "color": "#94a3b8",
+      "text": "● Terminé"
+    }
+  ],
+  "seasons": {
+    "1": {
+      "label": "Saison 1",
+      "title": "Saison 1",
+      "episodes": [
+        {
+          "n": 1,
+          "title": "Il suffit d'un déclic - page.1",
+          "id": "c2qrdvc067je"
+        },
+        {
+          "n": 2,
+          "title": "On a tous plusieurs facettes - page.2",
+          "id": "4l0qi2e4kt1u"
+        },
+        {
+          "n": 3,
+          "title": "Mais si, ça ira - page.3",
+          "id": "9m06b4jxw7wu"
+        },
+        {
+          "n": 4,
+          "title": "L'amour, ça arrive à tout le monde - page.4",
+          "id": "5l8z52it0lyi"
+        },
+        {
+          "n": 5,
+          "title": "Ça, ça ne se dit pas - page.5",
+          "id": "bhfr4buj30qe"
+        },
+        {
+          "n": 6,
+          "title": "L'été s'annonce chaud - page.6",
+          "id": "bmvnyfib2cpb"
+        },
+        {
+          "n": 7,
+          "title": "Là où tu es, là où je suis - page.7",
+          "id": "mjva0y7bk4y3"
+        },
+        {
+          "n": 8,
+          "title": "La vérité que révèle le mensonge - page.8",
+          "id": "aofav2l36mf8"
+        },
+        {
+          "n": 9,
+          "title": "C'est difficile, mais rien d'impossible - page.9",
+          "id": "80p44w1wect6"
+        },
+        {
+          "n": 10,
+          "title": "Jusqu'à ce que la neige fonde - page.10",
+          "id": "d8e5n1hd0ccz"
+        },
+        {
+          "n": 11,
+          "title": "Qui aime bien châtie bien - page.11",
+          "id": "j1xpoxipii6r"
+        },
+        {
+          "n": 12,
+          "title": "À jamais immuable - page.12",
+          "id": "hn8edojlksn2"
+        },
+        {
+          "n": 13,
+          "title": "J'aimerais au moins t'offrir ce ciel presque sans nuage - page.13",
+          "id": "y8cgmz20hpe8"
+        }
+      ]
+    },
+    "2": {
+      "label": "Saison 2",
+      "title": "Piece",
+      "episodes": [
+        {
+          "n": 1,
+          "title": "Épisode 1",
+          "id": "adhngk91j6og"
+        },
+        {
+          "n": 2,
+          "title": "Épisode 2",
+          "id": "ho71o02715v5"
+        },
+        {
+          "n": 3,
+          "title": "Épisode 3",
+          "id": "sni0vfps47il"
+        },
+        {
+          "n": 4,
+          "title": "Épisode 4",
+          "id": "roh4x6e5ikha"
+        },
+        {
+          "n": 5,
+          "title": "Épisode 5",
+          "id": "ay4eg190vg4y"
+        },
+        {
+          "n": 6,
+          "title": "Épisode 6",
+          "id": "1yy86hexlnec"
+        },
+        {
+          "n": 7,
+          "title": "Épisode 7",
+          "id": "cpz0zbf2jbr5"
+        },
+        {
+          "n": 8,
+          "title": "Épisode 8",
+          "id": "2i76k2iljo4d"
+        },
+        {
+          "n": 9,
+          "title": "Épisode 9",
+          "id": "h8jofx42z9k9"
+        },
+        {
+          "n": 10,
+          "title": "Épisode 10",
+          "id": "k1pripi60vmf"
+        },
+        {
+          "n": 11,
+          "title": "Épisode 11",
+          "id": "rw0qyyyllnc2"
+        },
+        {
+          "n": 12,
+          "title": "Épisode 12",
+          "id": "n1topb8caljg"
+        },
+        {
+          "n": 13,
+          "title": "Épisode 13",
+          "id": "w7ijapnyt1xz"
+        }
+      ]
+    }
+  },
+  "sourceUrl": "https://anime-sama.to/catalogue/horimiya/",
+  "tmdbId": 110070,
+  "logo": "https://image.tmdb.org/t/p/w500/7x0ezrWgpaFZHV5PbMvxQnQzmyq.png"
+}
